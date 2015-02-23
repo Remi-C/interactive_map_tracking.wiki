@@ -19,7 +19,7 @@
    - ~~docstring minimaliste dans le code~~
    - ~~un peu de commentaires pour expliquer le pourquoi du comment, surtout en cas de trick~~
 
-* ~~c'est le plug qui enregistre le nom d'utilisateur et le timestamp lors d'un changement de caméra
+* ~~c'est le plug qui enregistre le nom d'utilisateur et le timestamp lors d'un changement de caméra~~
    - ~~fabriquer un user_id et le stocker dans la colonne user_id::text~~
    - ~~fabriquer un writing_timestamp::text (type= texte, mais format = castable vers QT::timestamp )~~
    - ~~calculer max(hauteur,largeur). Si max > seuil, ne pas écrire~~
