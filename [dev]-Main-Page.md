@@ -47,7 +47,10 @@ On a donc simplement besoin d’une automation qui ajoute la zone de rendu à un
 Piste d’implémentation :
  * Ajouter un listener à l’évenement QT qui est déclenché par le changement de caméra.Ce listener déclenche l’ajout de la zone de rendu en tant que polygone (rectangle) à une couche d’un nom donné (par exemple “whos_where”)
 
-##How to install##
+##How to compile##
+    make clean
+    make
+    make deploy
 
 ##Implementation##
 
