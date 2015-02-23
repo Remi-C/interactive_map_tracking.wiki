@@ -44,6 +44,12 @@ It can be installed using two methods :
 
 ##Configure the plug-in
 
+There are very little parameters to this plugin.
+
+__By default the plug-in does nothing__ ! 
+
+To control it, click on the plug-in icon that has been added to QGIS icons when installing the plug-in.
+
 ##Coloring camera tracking layer
 ### coloring camera tracking with time
  - edit style of layer
