@@ -1,5 +1,5 @@
 * User Documentation
-  - [[Introduction to StreetGen|[User]-User-Guide]]  
+  - [[User Guide|[User]-User-Guide]]  
 * Technical documentation
   - [[dev Main page|[dev]-Main-Page]]  
   - [[dev RoadMap|[dev]-RoadMap]]  
