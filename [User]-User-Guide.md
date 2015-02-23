@@ -1,12 +1,19 @@
 ##Overall
-This QGIS 2.6 plug-in has been developed by Lionel Atty from IGN (France).
+This QGIS 2.6 plug-in has been developed by Lionel Atty from IGN (France), with ideas of Rémi Cura (Thales, IGN).
 
-This plug-in was designed to allow __concurrent editing awareness or history of editing__ (tracking), and to enable QGIS to play well with PostGIS database using trigger to __reconstruct geometry on the fly__
+[[images/plugin/GUI_of_plugin_explained.png]]
+
+This plug-in was designed to 
+* allow __concurrent editing awareness or history of editing__ (tracking)
+* enable QGIS to play well with PostGIS database that use trigger to __reconstruct geometry on the fly__
+
+Features can be used independently, the user get to choose.
+
 ###feature
 This plug-in add 2 features to QGIS, the user choose what feature he uses
 
 ####tracking the position 
-* each time the user change its position on QGIS map canvas, the screen rectangle is saved along with a user id and a timestamp. That is, if the user zoom level is compatible with edition (parameter)
+* each time the user change its position on QGIS map canvas (aka camera position), the screen rectangle is saved along with a user id and a timestamp. That is, if the user zoom level is sufficient (it is a parameter)
 * with correct QGIS styling, this enable to see : 
   + where the other users __are editing__ so two people won't hopefully edit the same area
   + where the other users (and self) __were editing__, so an user won't come and edit the same area twice
@@ -38,6 +45,28 @@ It can be installed using two methods :
   - relaunch your QGIS
 
 ##Configure the plug-in
+
+There are very little parameters to this plugin.
+
+__By default the plug-in does nothing__ ! 
+
+To control it, click on the plug-in icon that has been added to QGIS icons when installing the plug-in.
+[[/images/plugin/logo_LQ.png]]
+
+##Coloring camera tracking layer
+### coloring camera tracking with time
+ - edit style of layer
+ - choose graduated
+ - paste ` todatetime("writing_time")` in column field
+ - click button class
+![coloring camera position](https://github.com/Remi-C/street_gen/blob/master/gui/doc/doc_github/coloring_camera_position.png)
+
+### coloring camera tracking with user_id
+ - edit style of layer
+ - choose graduated or classified
+ - paste ` tostring("user_id")` in column field
+ - click button class
+![coloring camera position](https://github.com/Remi-C/street_gen/blob/master/gui/doc/doc_github/coloring_camera_position_by_user_id.png)
 
 
 ##Using the plug-in : Limitations
