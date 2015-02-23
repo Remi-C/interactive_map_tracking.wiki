@@ -1,12 +1,17 @@
 ##Overall
-This QGIS 2.6 plug-in has been developed by Lionel Atty from IGN (France).
+This QGIS 2.6 plug-in has been developed by Lionel Atty from IGN (France), with ideas of Rémi Cura (Thales, IGN).
 
-This plug-in was designed to allow __concurrent editing awareness or history of editing__ (tracking), and to enable QGIS to play well with PostGIS database using trigger to __reconstruct geometry on the fly__
+This plug-in was designed to 
+* allow __concurrent editing awareness or history of editing__ (tracking)
+* enable QGIS to play well with PostGIS database that use trigger to __reconstruct geometry on the fly__
+
+Features can be used independently, the user get to choose.
+
 ###feature
 This plug-in add 2 features to QGIS, the user choose what feature he uses
 
 ####tracking the position 
-* each time the user change its position on QGIS map canvas, the screen rectangle is saved along with a user id and a timestamp. That is, if the user zoom level is compatible with edition (parameter)
+* each time the user change its position on QGIS map canvas (aka camera position), the screen rectangle is saved along with a user id and a timestamp. That is, if the user zoom level is sufficient (it is a parameter)
 * with correct QGIS styling, this enable to see : 
   + where the other users __are editing__ so two people won't hopefully edit the same area
   + where the other users (and self) __were editing__, so an user won't come and edit the same area twice
