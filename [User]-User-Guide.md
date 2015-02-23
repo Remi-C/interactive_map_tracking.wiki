@@ -55,11 +55,12 @@ __By default the plug-in does nothing__ !
 
 Notice that for the tracking you have to select a compatible layer to write the tracking information.
 The layer can be any qgis vector layer type,  
-but it must has __at least__ (other attributes will be filed with null) :  
+but it must has __at least__ (other attributes will be filed with null) :+1: 
 * A column `user_id` of type text
 * A column `w_time` of type text (but following the iso format for time, for usage)
 
-To control it, click on the plug-in icon that has been added to QGIS icons when installing the plug-in.
+
+To control the plugin, click on the plug-in icon that has been added to QGIS icons when installing the plug-in.
 [[/images/plugin/logo_LQ.png]]
 
 Then configure the parameters : 
