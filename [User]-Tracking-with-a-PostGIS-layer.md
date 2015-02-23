@@ -4,6 +4,7 @@ However, it is particularly interesting when using a PostGIS vector layer.
 It enables to perform multi-user tracking, easily tune the saved geometry, and compute editing-duration map.
 
 ##Multi-user tracking
+[[multi_/images/plugin/user_tracking_edited.png]]
 ##Tune the saved screen camera geometry for more realistic tracking
 ##Compute editing-duration map
 In the plug-in folder there is a SQL script that gives 2 example on how to compute an edition-duration map.
