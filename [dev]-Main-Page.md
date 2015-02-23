@@ -50,7 +50,7 @@ Piste d’implémentation :
 ##How to compile##
     make clean
     make
-    make deploy
+    (sudo) make deploy
 
 ##Implementation##
 
