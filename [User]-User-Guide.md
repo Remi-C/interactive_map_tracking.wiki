@@ -58,6 +58,22 @@ To control it, click on the plug-in icon that has been added to QGIS icons when 
 Then configure the parameters : 
 [[/images/plugin/GUI_of_plugin_explained.png]]
 
+As a regular user, you shouldn't use the last tab (dev).
+
+Notice that for the tracking you have to select a compatible layer to write the tracking information.
+The layer can be any qgis vector layer type,  
+but it must has at least :  
+* A column `user_id` of type text
+* A column `w_time` of type text (but following the iso format for time, for usage)
+
+
+## Using the plug-in
+###Tracking
+When the tracking is activated, the position of the screen will be saved automatically every time you change you screen position in QGIS, if you are close enough (depending on the parameter).
+Each screen geometry saved also has a user-id given by your computer, as well as a time of saving.
+
+Both of this attributes can be used to display who did what and when within QGIS, or even create a map of editing time
+
 ##Coloring camera tracking layer
 ### coloring camera tracking with time
  - edit style of layer
@@ -73,6 +89,8 @@ Then configure the parameters :
  - click button class
 ![coloring camera position](https://github.com/Remi-C/street_gen/blob/master/gui/doc/doc_github/coloring_camera_position_by_user_id.png)
 
+##Creating an edition-duration map
+You can create an edition-duration map, based on 
 
 ##Using the plug-in : Limitations
 * tracking
