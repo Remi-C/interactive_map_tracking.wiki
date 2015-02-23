@@ -44,6 +44,21 @@ It can be installed using two methods :
 
 ##Configure the plug-in
 
+##Coloring camera tracking layer
+### coloring camera tracking with time
+ - edit style of layer
+ - choose graduated
+ - paste ` todatetime("writing_time")` in column field
+ - click button class
+![coloring camera position](https://github.com/Remi-C/street_gen/blob/master/gui/doc/doc_github/coloring_camera_position.png)
+
+### coloring camera tracking with user_id
+ - edit style of layer
+ - choose graduated or classified
+ - paste ` tostring("user_id")` in column field
+ - click button class
+![coloring camera position](https://github.com/Remi-C/street_gen/blob/master/gui/doc/doc_github/coloring_camera_position_by_user_id.png)
+
 
 ##Using the plug-in : Limitations
 * tracking
