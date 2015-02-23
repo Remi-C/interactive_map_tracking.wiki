@@ -1,7 +1,7 @@
 ##Overall
 This QGIS 2.6 plug-in has been developed by Lionel Atty from IGN (France), with ideas of Rémi Cura (Thales, IGN).
 
-[[images/plugin/logo.png]]
+[[./images/plugin/logo.png]]
 
 This plug-in was designed to 
 * allow __concurrent editing awareness or history of editing__ (tracking)
