@@ -11,7 +11,7 @@ This is simply a matter of styling in qgis.
 The user_id is computed in qgis and is composed of os session name, and ip.
 
 This image demonstrates the tracking of 3 people working simultaneously to edit data (a road network).
-Each nows immediatly if another user is editing in the same area.
+Each knows immediately if another user is editing in the same area.
 Each user can also see the remaining place to edit
 
 [[/images/plugin/multi_user_tracking_edited.png]]
