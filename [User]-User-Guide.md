@@ -49,6 +49,7 @@ There are very little parameters to this plugin.
 __By default the plug-in does nothing__ ! 
 
 To control it, click on the plug-in icon that has been added to QGIS icons when installing the plug-in.
+[[/images/plugin/logo_LQ.png]]
 
 ##Coloring camera tracking layer
 ### coloring camera tracking with time
