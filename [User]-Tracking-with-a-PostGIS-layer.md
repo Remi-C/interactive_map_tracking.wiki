@@ -3,7 +3,17 @@ However, it is particularly interesting when using a PostGIS vector layer.
 
 It enables to perform multi-user tracking, easily tune the saved geometry, and compute editing-duration map.
 
+The following example can be found in `./sql_for_postgis/`
+
 ##Multi-user tracking
+When several people are tracking on the same postgis layer, it is possible to see where and when each was/is editing.
+This is simply a matter of styling in qgis.
+The user_id is computed in qgis and is composed of os session name, and ip.
+
+This image demonstrates the tracking of 3 people working simultaneously to edit data (a road network).
+Each nows immediatly if another user is editing in the same area.
+Each user can also see the remaining place to edit
+
 [[/images/plugin/multi_user_tracking_edited.png]]
 ##Tune the saved screen camera geometry for more realistic tracking
 ##Compute editing-duration map
