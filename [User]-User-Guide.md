@@ -1,4 +1,4 @@
-[[images/plugin/logo_MQ.png]]
+[[images/plugin/logo_LQ.png]]
 
 ##Overall
 This QGIS 2.6 plug-in has been developed by Lionel Atty from IGN (France), with ideas of Rémi Cura (Thales, IGN).
@@ -74,6 +74,8 @@ As a regular user, you shouldn't use the last tab (dev).
 When the tracking is activated, the position of the screen will be saved automatically every time you change you screen position in QGIS, if you are close enough (depending on the parameter).
 Each screen geometry saved also has a user-id given by your computer, as well as a time of saving.
 
+[[/images/plugin/principle_of_tracking.png]]
+
 Both of this attributes can be used to display who did what and when within QGIS, or even create a map of editing time
 
 ##Coloring camera tracking layer
@@ -92,14 +94,16 @@ Both of this attributes can be used to display who did what and when within QGIS
 ![coloring camera position](https://github.com/Remi-C/street_gen/blob/master/gui/doc/doc_github/coloring_camera_position_by_user_id.png)
 
 ##Creating an edition-duration map
-You can create an edition-duration map, based on 
+You can create an edition-duration map, see [[Using a PostGIS layer for tracking|[User]-Tracking-with-a-PostGIS-layer]]
 
 ##Using the plug-in : Limitations
 * tracking
   - when the tracking layer is not diplayed, no tracking
   - because the plug-in writes each camera position, it may slow navigation when using a lot of scroll/unscroll
+  - In certain condition, non metric coordinates could cause weird behavior
 * Autosave/refresh
   - The Do/Undo feature can't be used
   -  when using the node tool, auto saving will loose the selection of nodes 
+
 ##Improving the plug-in 
 This is an open source project, any test/idea/contribution is welcome.
