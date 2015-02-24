@@ -1,7 +1,7 @@
  + User Documentation
    - [[User Guide|[User]-User-Guide]]  
    - [[Using a PostGIS layer|[User]-Tracking-with-a-PostGIS-layer]]  
-   - [[Demo of auto-save-refresh|[user]-Demo-of-tracking]]  
+   - [[Demo of Tracking|[user]-Demo-of-tracking]]  
    - [[Demo of auto-save-refresh|[user]-Demo-of-auto-save-refresh]]  
 
  + Technical documentation
