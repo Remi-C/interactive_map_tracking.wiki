@@ -32,5 +32,8 @@ Select the Node tool, and edit a line
 
 [[/images/plugin/demo_autosave_5.png]]
 
-When you release your click, the edit is autosaved as before, and the poly is again autoamtically recomputed by trigger.
+When you release your click, the edit is autosaved as before, and the poly is again automatically recomputed by trigger. AS you can see, the poly is the new buffer around line with a new random radius
 [[/images/plugin/demo_autosave_6.png]] 
+
+Of course this example is not very useful, because a random buffer over a line is not that interestsing. However the mechanism can be adapted to do fairly advanced geometric processing, like in the image at the beginning of the page.
+Geometry can also be totally decorelated like in this example of edition, where a geometrical edition of a point launch a trigger that compute the new value of a parameter, which is in turn used to generate new geometry
