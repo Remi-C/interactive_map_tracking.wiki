@@ -78,22 +78,30 @@ Each screen geometry saved also has a user-id given by your computer, as well as
 
 Both of this attributes can be used to display who did what and when within QGIS, or even create a map of editing time
 
-##Coloring camera tracking layer
-### coloring camera tracking with time
+###Coloring camera tracking layer
+#### coloring camera tracking with time
  - edit style of layer
  - choose graduated
  - paste ` todatetime("writing_time")` in column field
  - click button class
 ![coloring camera position](https://github.com/Remi-C/street_gen/blob/master/gui/doc/doc_github/coloring_camera_position.png)
 
-### coloring camera tracking with user_id
+#### coloring camera tracking with user_id
  - edit style of layer
  - choose graduated or classified
  - paste ` tostring("user_id")` in column field
  - click button class
 ![coloring camera position](https://github.com/Remi-C/street_gen/blob/master/gui/doc/doc_github/coloring_camera_position_by_user_id.png)
 
-##Creating an edition-duration map
+### Auto save and refresh feature
+This feature can only be used on PostGIS vector layers, because it wouldn't make much sense elsewhere.
+
+When activated, each edition (geometry or attribute) that you perform on a PostGIS vector layer is instantaneously saved, and QGIS display is refreshed afterward.  
+This behaviour skip the whole Do/Undo QGIS feature, but allow to use on-the-fly generation of geometry in database.
+
+[[/images/plugin/auto_save_combined.png]]
+ 
+###Creating an edition-duration map
 You can create an edition-duration map, see [[Using a PostGIS layer for tracking|[User]-Tracking-with-a-PostGIS-layer]]
 
 ##Using the plug-in : Limitations
