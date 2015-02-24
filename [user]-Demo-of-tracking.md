@@ -1,5 +1,12 @@
 # Demo of Tracking
 
+For advanced use of tracking, you can also consult the page dedicated to [tracking with PostGIS layer]([User]-Tracking-with-a-PostGIS-layer), which also show example of hexagonal edit-duration map and edit-to-do map.
+
+You can also style your tracking layer according to time or user_id as explained in the [User Guide](/wiki/[User]-User-Guide.md)
+
+This page contains an example of single user tracking, not necessitating PostGIS, and an example of multi-user tracking, which necessitate PostGIS.
+
+
 ## Single User Tracking Demo
 You will only need QGIS 2.6 and plugin
 
@@ -58,3 +65,4 @@ How to use it :
 * you will see the position and history of position for each user that has activated tracking.
 
 ### Illustrations
+
