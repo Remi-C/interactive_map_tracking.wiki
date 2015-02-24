@@ -18,25 +18,25 @@ The user modified files are  :
 
 ##global behaviour
 The global idea is as follow : 
- *  upon launching/stopping of plugin, 3 threads are started/stopped (always running : crone job)
-  - autosave  (when a layer change , save immediately the change) 
-  - autorefresh (when saving, refresh the screen)
-  - tracking (when moving camera, save camera position)
- * There are some class variable acting as signal
- * the thread read constently this class variable
- * Upon some qgis events, some class variable may be changed
- * When a thread see a given state of class variable, it launches an action
-   - save, refresh ...
-
+* tracking
+  - the user select a tracking layer. 
+    + The compatibility is checked before it can be chosen
+    + The plugin generate a user_id by concatenating os.user and ip address
+  - the user select a threshold, so that camera position won't be saved if (min(width, height)>threshold)
+   + the user is a positive float
+  - then , each time the user moves the camera (zoom, displacement), the plugin listen to those type of events and launch a function
+  - when there is an event, a function is called that : 
+    + compute a rectangle polygon out of screen geometry
+    + get time (QT)
+    + add a new row to postgis layer, with geometry, time, user_id. The primary key column is set to 0 or NULL 
+* autosave/commit
+ - the user activate the feature in the plugin GUI
+ - when the user select/deselect a __PostGIS__ vector layer, the plugin start listening to edit events. 
+   + when an edit event is fired, the plugin launch the autosave function
+   + at the end of autosave function, the plugin launch autorefresh function
 
 ##Call sequence
+The call sequence is done by QT events
 
-The call sequence between thread is always the same.
-there are 2 groups of threads : autosave/refresh, and tracking.
- * autosave/refresh
-   - it is always the autosave class varibale which is activated.
-   - it conduces to execution of autosave function, which activate the refresh variable and desactivate the autosave variable
-   - it conduces to execution of refresh function, which desactivate the refresh variable, and refresh.
- * tracking : 
-   - some qgis event (camera change) activate the class tracking variable 
-   - the thread ends up to launch tracking function, which write the current camera position, and desactivate the class tracking variable 
+* tracking
+* auto save and refresh
