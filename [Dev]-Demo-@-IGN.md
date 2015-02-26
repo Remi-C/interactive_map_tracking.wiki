@@ -1,5 +1,4 @@
-Le but est de convaincre les gens de tester , en 10+5 min de démo, le scénario serait : (basé sur xp thales, tunable): (L=Yoyo, R=Rémi, A=assistant). On va du plus généraliste au plus précis.
-J'ai pas trop détaillée ta partie car tu vois sans doute mieux que moi quoi dire.
+Le but est de convaincre les gens de tester , en 10+5 min de démo, le scénario serait : (basé sur xp thales, tunable): (L=Yoyo, R=Rémi, A=assistant). On va du plus généraliste au plus précis. 
 
 * on commence sur le site du projet but: intéresser
   - le déroulement de la démo : présentation générale, demo, présentation technique
@@ -46,6 +45,7 @@ J'ai pas trop détaillée ta partie car tu vois sans doute mieux que moi quoi di
 
 
 * On passe aux explications techniques : but: montrer que faire un plugin est simple, montrer que c'est facile de contribuer
+J'ai pas trop détaillé la partie de YoYo
 ==> 6min30
   - expliquer les grandes lignes de la création du plugin en se basant sur la doc
   - rappeler le principe du mecanisme event/listener (pour les gens qui connaissent pas les GUI)
