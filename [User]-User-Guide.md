@@ -82,7 +82,7 @@ Both of this attributes can be used to display who did what and when within QGIS
 #### coloring camera tracking with time
  - edit style of layer
  - choose graduated
- - paste ` todatetime("writing_time")` in column field
+ - paste ` todatetime("w_time")` in column field
  - click button class
 ![coloring camera position](https://github.com/Remi-C/street_gen/blob/master/gui/doc/doc_github/coloring_camera_position.png)
 
