@@ -9,6 +9,9 @@ Developed by Lionel Atty (IGN).
 
 ##Implementation##
 
+Here is a simple schema for global structure of the plugin :  
+[[/images/plugin/dev_plugin_principle_schema.png]]
+
 ##dirty trick to check with mailing list##
  * ~~using the epsilon zoom to force refresh~~
   - ~~[thread on mailing list](http://lists.osgeo.org/pipermail/qgis-developer/2015-February/036682.html)~~
