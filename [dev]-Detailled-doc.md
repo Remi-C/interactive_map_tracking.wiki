@@ -9,12 +9,12 @@ This step construct all the infrastructure for plugin.
 
 ##files 
 The user modified files are  : 
- - streetgen3.py  : main file , contain main plugin class
- - sg3_tools.py : contains only a function to build a geometry from screen extent
+ - interactive_map_tracking.py  : main file , contain main plugin class
+ - imt_tools.py : contains only a function to build a geometry from screen extent
  - qgis_mapcanvas_tools.py : functions related to mapcanvas (rendering)
  - qgis_layer_tools.py : function to save change
  - qgis_gui_tools.py  : define the behavior of GUI button
- - (streetgen3_dialog_base.ui) : fabricated with qcreator, define the layout of plugin (button, shape ...)
+ - (interactive_map_tracking_dialog_base.ui) : fabricated with qcreator, define the layout of plugin (button, shape ...)
 
 ##global behaviour
 The global idea is as follow : 
@@ -36,7 +36,22 @@ The global idea is as follow :
    + at the end of autosave function, the plugin launch autorefresh function
 
 ##Call sequence
-The call sequence is done by QT events
+The call sequence is done by QT events/signals used by QGIS for communication between core engine, processes, plugins, ...
 
-* tracking
-* auto save and refresh
+List of QGIS signals we used/intercepted/tracked in our plugin:
+
+- For AutoSave&Refresh:
+
+    - [CurrentLayerChanged(QgsMapLayer* layer)](http://qgis.org/api/classQgisInterface.html#a7e502c8c406538e6b518c4d93cc741d8) : emitted whenever current (selected) *layer* changes. Emitted by **QgisInterface**.
+    - [LayerModified()](http://qgis.org/api/classQgsVectorLayer.html#a9171cdf6efb256841701ea07cdde2e7d) : This signal is emitted when modifications has been done on *layer*. Emitted by **QgsVectorLayer**
+    - [renderComplete(QPainter*)](http://qgis.org/api/classQgsMapCanvas.html#a4bdb701f5f08067ff4ce00de9e19b662) : Emitted when the *canvas* has rendered. Emitted by **QgsMapCanvas**
+
+- For Tracking Position:
+    - [extentsChanged()](http://qgis.org/api/classQgsMapCanvas.html#a2a91ee382ce605e3382b74693f9c4d80) : Emitted when the *extents* of the *map* change. Emitted by **QgsMapCanvas**
+    - [renderComplete(QPainter*)](http://qgis.org/api/classQgsMapCanvas.html#a4bdb701f5f08067ff4ce00de9e19b662) : Emitted when the *canvas* has rendered. Emitted by **QgsMapCanvas**
+
+For informations, 
+Python type of class used (from QGIS Python interface):
+- *QgsVectorLayer* : `<class 'qgis._core.QgsVectorLayer'>`
+- *QgisInterface* : `<class 'qgis._gui.QgisInterface'>`
+- *QgsMapCanvas* : `<class 'qgis._gui.QgsMapCanvas'>`
