@@ -6,7 +6,7 @@
       A l'IGN : utilisez la couche de demo en libre service!  
       Serveur : 172.16.3.50   Port : 5432  Id : tracking MdP : tracking  
       couche de tracking : tracking.camera_tracking
- 3. [[Demo du tracking|[user]-Demo-of-auto-save-refresh]]
+ 3. [[Demo Auto-Save-Refresh|[user]-Demo-of-auto-save-refresh]]
  4. [Amélioration/Bug/Commentaires](/Remi-C/interactive_map_tracking/issues)
 
 3. Demo 
