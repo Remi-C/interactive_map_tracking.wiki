@@ -102,7 +102,7 @@ This behaviour skip the whole Do/Undo QGIS feature, but allow to use on-the-fly 
 [[/images/plugin/auto_save_combined.png]]
  
 ###Creating an edition-duration map
-You can create an edition-duration map, see [[Using a PostGIS layer for tracking|[User]-Tracking-with-a-PostGIS-layer]]
+You can create an edition-duration map, see [[Using a PostGIS layer for tracking|[User]-Advanced-Tracking-with-a-PostGIS-layer]]
 
 ##Using the plug-in : Limitations
 * tracking
