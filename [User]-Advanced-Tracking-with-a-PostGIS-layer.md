@@ -1,7 +1,11 @@
 The tracking can be done with any QGIS vector layer.
 However, it is particularly interesting when using a PostGIS vector layer.
 
-It enables to perform multi-user tracking, easily tune the saved geometry, and compute editing-duration map.
+It enables to 
+ * perform multi-user tracking
+ * create single user and mutli user __conflict detection__
+ * easily tune the saved geometry
+ * and compute __editing-duration map__.
 
 The following examples can be found in `./sql_for_postgis/`
 
@@ -23,6 +27,8 @@ It shows how to add a trigger to the tracking table, so that instead of saving t
 
 This is not only for aesthetic purpose, we observed that user tend to edit what is toward the center of the screen. If a feature to edit is in the corner, user tend to move the camera.
 
+####
+
 ##Compute editing-duration map
 In the plug-in folder there is a SQL script that gives 2 example on how to compute an edition-duration map.
 `example_editing_duration_map.sql`
@@ -34,4 +40,5 @@ The second example use an hexagonal grid, and for each tile, sum the time spent 
 
 
 This map could be computed in real time and used to track the place remaining to edit (here : The red crossed tile are non-edited tiles.).
-[[/images/plugin/edition_time_with_hexagonal_grid.png]]
+[[/images/plugin/grid_with_log_scale_and_todo.png]]
+
