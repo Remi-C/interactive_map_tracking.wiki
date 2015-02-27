@@ -11,12 +11,12 @@
 
 3. Demo 
  1. Tracking  
-  1. Explain how it can be done with shapefile or postgis
-  2. Simple tracking 
-  3. Tracking Conflict same user
-  4. Tracking Multi-users
-  5. Tracking conflict Multi-users  
+    1. Explain how it can be done with shapefile or postgis
+    2. Simple tracking 
+    3. Tracking Conflict same user
+    4. Tracking Multi-users
+    5. Tracking conflict Multi-users  
 
- 2.Autosave  
-  1. Auto-save-refresh simple (polygon random color)
-  2. Auto-save-refresh complex : StreetGen
+ 2. Autosave  
+    1. Auto-save-refresh simple (polygon random color)
+    2. Auto-save-refresh complex : StreetGen
