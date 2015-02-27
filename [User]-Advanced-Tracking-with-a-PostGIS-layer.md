@@ -27,7 +27,30 @@ It shows how to add a trigger to the tracking table, so that instead of saving t
 
 This is not only for aesthetic purpose, we observed that user tend to edit what is toward the center of the screen. If a feature to edit is in the corner, user tend to move the camera.
 
-####
+## Detect conflicts
+We propose a simplistic example of automatic conflict detection.
+For both type of conflict (user to its past self, and user to another user), we create a PostGIS view that will shows area of conflict.
+So the behaviour is that  when the user is in a conflict situation, a big messages immediately shows on the screen, with info to deal with the problem
+
+###Single user conflict : edition on an already edited area
+Here is an example with QGIS styling for a user to past-self conflict.
+
+The conflict appears when an user edit in the same area where he was editing more than 5 minutes ago.
+In this scenario, the user edited the area in the past, and there is no reason to come back here, hence the warning.
+[[/images/plugin/single_user_conflict.png]]
+
+###Multi user conflict : edition at the same time of the same area by different users
+
+Here is another example of user to user conflcit.
+
+This conflict when two different users are editing in the same area, approximately at the same time (in less than 5 minutes of interval).
+In this scenario, several users are editing the same data, and we don't want theim to edit the same place at the same time, hence the warning.
+[[/images/plugin/multi_user_conflict.png]]
+
+### Both conflict
+Of course both conflicts (or more) could be created, with custom logic (for instance create several groups of user, one editing group, one quality/control group, etc).
+Here is an example of both conflict being used at the same time.
+[[/images/plugin/both_conflict.png]]
 
 ##Compute editing-duration map
 In the plug-in folder there is a SQL script that gives 2 example on how to compute an edition-duration map.
