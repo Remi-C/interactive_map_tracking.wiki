@@ -1,7 +1,7 @@
 Demo images :  
 [[/images/plugin/demo/MQ/auto_update_of_hex_grid_01.png]]
 [[/images/plugin/demo/MQ/auto_update_of_hex_grid_02.png]]
-[[/images/plugin/demo/MQ/auto_update_of_hex_grid_03.png]]
+[[/images/plugin/demo/auto_update_of_hex_grid_03.png]]
 [[/images/plugin/demo/MQ/auto_update_of_hex_grid_04.png]]
 [[/images/plugin/demo/MQ/auto_update_of_hex_grid_05.png]]
 [[/images/plugin/demo/MQ/auto_update_of_hex_grid_06.png]]
