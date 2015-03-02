@@ -24,17 +24,17 @@ Put it to red if <=0, blue otherwise.
 THis image shows a scenario where the user want to edit some data
 [[/images/plugin/demo/MQ/auto_update_of_hex_grid_01.png]]
 
-The user add a polygon to `adding_cells_to_hex_grid` on the area where he wants to work
+The user add a polygon to `adding_cells_to_hex_grid` on the area where he wants to work  
 [[/images/plugin/demo/MQ/auto_update_of_hex_grid_02.png]]
 
-The user has to enter the hexagonal cell size (here 30 meters)
+The user has to enter the hexagonal cell size (here 30 meters)  
 [[/images/plugin/demo/MQ/auto_update_of_hex_grid_03.png]]
 
 It automatically creates corresponding tiles in `hexagonal_grid`.
-The tiles are red because there is no edition time spent on the area
+The tiles are red because there is no edition time spent on the area  
 [[/images/plugin/demo/MQ/auto_update_of_hex_grid_04.png]]
 
-When the user begins to edit, his camera position is tracked.
+When the user begins to edit, his camera position is tracked.  
 [[/images/plugin/demo/MQ/auto_update_of_hex_grid_05.png]]
 
  When more than one position is saved, the hex grid is automatically updated in the previous working area (camera_position). This is a conservative behaviour that enable to take break or stop working without artificially inrceasing the time spent on an area
