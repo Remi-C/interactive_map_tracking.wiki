@@ -19,4 +19,7 @@ Rémi worked on usability
 
 Any contribution to the project is very welcome (GPL)
 
+This work was partly supported by Agence Nationale de la Recherche Grant ANR-12-VBDU-0002-09 ([TrafiPollu project](https://sites.google.com/site/trafipollu/)).
+
+
 03/2015
