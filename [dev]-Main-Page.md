@@ -12,6 +12,9 @@ Developed by Lionel Atty (IGN).
 Here is a simple schema for global structure of the plugin :  
 [[/images/plugin/dev_plugin_principle_schema.png]]
 
+Her is another schema related to the web browser within the GUI for the doc and about page
+[[/images/plugin/plugin_webview_schema_image.png]]
+
 ##dirty trick to check with mailing list##
  * ~~using the epsilon zoom to force refresh~~
   - ~~[thread on mailing list](http://lists.osgeo.org/pipermail/qgis-developer/2015-February/036682.html)~~
