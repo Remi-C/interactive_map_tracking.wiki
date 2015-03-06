@@ -1,14 +1,17 @@
 
 ## GENERAL :
  * update doc :
-   - doc détaillée sur les signaux (remplacer la partie sur les threads)
+   - add video
+   - ~~doc détaillée sur les signaux (remplacer la partie sur les threads)~~
    - ~~doc de niveau user qui explique chaque paramètre de la GUI~~
    - ~~je m'occupe de faire la doc des features~~
- * envoyer le pluggin sur le dépôt QGIS
-   - ajouter un texte de license dans tous les fichiers
+ * ~~envoyer le pluggin sur le dépôt QGIS~~
+   - ~~ajouter un texte de license dans tous les fichiers~~
 
-##NOUVEL FEATURE :
- * tracking : grouping of screen position saving for more efficient tracking
+##NEW FEATURE :
+ * tracking : 
+   - in 2.8 , propose to create automatically an imemory tracking layer, propose to save it afterward
+   - ~~grouping of screen position saving for more efficient tracking~~
  
 
 ## Finished
