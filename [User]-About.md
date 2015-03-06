@@ -19,7 +19,8 @@ Rémi worked on usability
 
 Any contribution to the project is very welcome (GPL)
 
-This work was partly supported by Agence Nationale de la Recherche Grant ANR-12-VBDU-0002-09 ([TrafiPollu project](https://sites.google.com/site/trafipollu/)).
+This work was partly supported by Agence Nationale de
+la Recherche Grant ANR-12-VBDU-0002-09 (TrafiPollu project), and by Thales Training & Simulation SAS within FUI project TerraMobilita. The result of this works is under the co-property of IGN and Thales Training & Simulation SAS
 
 
 03/2015
