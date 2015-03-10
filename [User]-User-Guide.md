@@ -11,6 +11,8 @@ This plug-in was designed to
 
 Features can be used independently, the user get to choose.
 
+You can watch a short video presenting the features
+[![Demo on video](https://raw.githubusercontent.com/wiki/Remi-C/interactive_map_tracking/videos/icon_video_LQ.png)](http://www.youtube.com/watch?v=grlkUvvSf3w&hd=1)
 ###feature
 This plug-in add 2 features to QGIS, the user choose what feature he uses
 
