@@ -1,0 +1,1227 @@
+<?xml version='1.0' encoding='utf-8'?>
+<mlt title="Anonymous Submission" version="0.7.7" root="/home/remi" LC_NUMERIC="en_GB.UTF-8">
+ <profile width="1440" display_aspect_den="9" colorspace="709" frame_rate_den="1" description="HDV 1440x1080i 25 fps" height="1080" display_aspect_num="16" frame_rate_num="25" progressive="0" sample_aspect_num="4" sample_aspect_den="3"/>
+ <producer in="0" out="16272" id="black">
+  <property name="mlt_type">producer</property>
+  <property name="length">16273</property>
+  <property name="eof">pause</property>
+  <property name="resource">black</property>
+  <property name="aspect_ratio">0</property>
+  <property name="mlt_service">colour</property>
+ </producer>
+ <playlist id="black_track">
+  <entry in="0" out="8570" producer="black"/>
+ </playlist>
+ <playlist id="playlist1"/>
+ <playlist id="playlist2"/>
+ <producer in="0" out="995" id="12">
+  <property name="mlt_type">producer</property>
+  <property name="length">996</property>
+  <property name="eof">pause</property>
+  <property name="resource">/media/sf_E_RemiCura/PROJETS/interactive_map_tracking.wiki/videos/full_presentation_merging/223_demo_mu_tracking_visibility.mp4</property>
+  <property name="meta.media.nb_streams">1</property>
+  <property name="meta.media.0.stream.type">video</property>
+  <property name="meta.media.0.stream.frame_rate">30.000000</property>
+  <property name="meta.media.0.stream.sample_aspect_ratio">0.000000</property>
+  <property name="meta.media.0.codec.frame_rate">60.000000</property>
+  <property name="meta.media.0.codec.pix_fmt">yuv420p</property>
+  <property name="meta.media.0.codec.sample_aspect_ratio">0.000000</property>
+  <property name="meta.media.0.codec.colorspace">709</property>
+  <property name="meta.media.0.codec.name">h264</property>
+  <property name="meta.media.0.codec.long_name">H.264 / AVC / MPEG-4 AVC / MPEG-4 part 10</property>
+  <property name="meta.media.0.codec.bit_rate">619205</property>
+  <property name="meta.attr.major_brand.markup">isom</property>
+  <property name="meta.attr.minor_version.markup">512</property>
+  <property name="meta.attr.compatible_brands.markup">isomiso2avc1mp41</property>
+  <property name="meta.attr.encoder.markup">Lavf56.24.101</property>
+  <property name="seekable">1</property>
+  <property name="meta.media.sample_aspect_num">1</property>
+  <property name="meta.media.sample_aspect_den">1</property>
+  <property name="aspect_ratio">1.000000</property>
+  <property name="audio_index">-1</property>
+  <property name="video_index">0</property>
+  <property name="mlt_service">avformat</property>
+  <property name="meta.media.frame_rate_num">30</property>
+  <property name="meta.media.frame_rate_den">1</property>
+  <property name="source_fps">30.000000</property>
+  <property name="meta.media.colorspace">709</property>
+  <property name="meta.media.width">1130</property>
+  <property name="meta.media.height">846</property>
+  <property name="meta.media.top_field_first">0</property>
+  <property name="meta.media.progressive">1</property>
+ </producer>
+ <producer in="0" out="663" id="slowmotion:12:1.5">
+  <property name="mlt_type">producer</property>
+  <property name="length">664</property>
+  <property name="eof">pause</property>
+  <property name="resource">/media/sf_E_RemiCura/PROJETS/interactive_map_tracking.wiki/videos/full_presentation_merging/223_demo_mu_tracking_visibility.mp4?1.5</property>
+  <property name="aspect_ratio">1.000000</property>
+  <property name="mlt_service">framebuffer</property>
+ </producer>
+ <playlist id="playlist3">
+  <blank length="3667"/>
+  <entry in="117" out="331" producer="12"/>
+  <blank length="47"/>
+  <entry in="319" out="546" producer="slowmotion:12:1.5"/>
+ </playlist>
+ <producer in="0" out="175" id="2">
+  <property name="mlt_type">producer</property>
+  <property name="length">176</property>
+  <property name="eof">pause</property>
+  <property name="resource">/media/sf_E_RemiCura/PROJETS/interactive_map_tracking.wiki/videos/full_presentation_merging/111_2_features.mp4</property>
+  <property name="meta.media.nb_streams">1</property>
+  <property name="meta.media.0.stream.type">video</property>
+  <property name="meta.media.0.stream.frame_rate">30.000000</property>
+  <property name="meta.media.0.stream.sample_aspect_ratio">0.000000</property>
+  <property name="meta.media.0.codec.frame_rate">60.000000</property>
+  <property name="meta.media.0.codec.pix_fmt">yuv420p</property>
+  <property name="meta.media.0.codec.sample_aspect_ratio">0.000000</property>
+  <property name="meta.media.0.codec.colorspace">709</property>
+  <property name="meta.media.0.codec.name">h264</property>
+  <property name="meta.media.0.codec.long_name">H.264 / AVC / MPEG-4 AVC / MPEG-4 part 10</property>
+  <property name="meta.media.0.codec.bit_rate">183643</property>
+  <property name="meta.attr.major_brand.markup">isom</property>
+  <property name="meta.attr.minor_version.markup">512</property>
+  <property name="meta.attr.compatible_brands.markup">isomiso2avc1mp41</property>
+  <property name="meta.attr.encoder.markup">Lavf56.24.101</property>
+  <property name="seekable">1</property>
+  <property name="meta.media.sample_aspect_num">1</property>
+  <property name="meta.media.sample_aspect_den">1</property>
+  <property name="aspect_ratio">1.000000</property>
+  <property name="audio_index">-1</property>
+  <property name="video_index">0</property>
+  <property name="mlt_service">avformat</property>
+  <property name="meta.media.frame_rate_num">30</property>
+  <property name="meta.media.frame_rate_den">1</property>
+  <property name="source_fps">30.000000</property>
+  <property name="meta.media.colorspace">709</property>
+  <property name="meta.media.width">1130</property>
+  <property name="meta.media.height">846</property>
+  <property name="meta.media.top_field_first">0</property>
+  <property name="meta.media.progressive">1</property>
+ </producer>
+ <producer in="0" out="228" id="4">
+  <property name="mlt_type">producer</property>
+  <property name="length">229</property>
+  <property name="eof">pause</property>
+  <property name="resource">/media/sf_E_RemiCura/PROJETS/interactive_map_tracking.wiki/videos/full_presentation_merging/201_SImple_tracking_sumup.mp4</property>
+  <property name="meta.media.nb_streams">1</property>
+  <property name="meta.media.0.stream.type">video</property>
+  <property name="meta.media.0.stream.frame_rate">30.000000</property>
+  <property name="meta.media.0.stream.sample_aspect_ratio">0.000000</property>
+  <property name="meta.media.0.codec.frame_rate">60.000000</property>
+  <property name="meta.media.0.codec.pix_fmt">yuv420p</property>
+  <property name="meta.media.0.codec.sample_aspect_ratio">0.000000</property>
+  <property name="meta.media.0.codec.colorspace">709</property>
+  <property name="meta.media.0.codec.name">h264</property>
+  <property name="meta.media.0.codec.long_name">H.264 / AVC / MPEG-4 AVC / MPEG-4 part 10</property>
+  <property name="meta.media.0.codec.bit_rate">229618</property>
+  <property name="meta.attr.major_brand.markup">isom</property>
+  <property name="meta.attr.minor_version.markup">512</property>
+  <property name="meta.attr.compatible_brands.markup">isomiso2avc1mp41</property>
+  <property name="meta.attr.encoder.markup">Lavf56.24.101</property>
+  <property name="seekable">1</property>
+  <property name="meta.media.sample_aspect_num">1</property>
+  <property name="meta.media.sample_aspect_den">1</property>
+  <property name="aspect_ratio">1.000000</property>
+  <property name="audio_index">-1</property>
+  <property name="video_index">0</property>
+  <property name="mlt_service">avformat</property>
+  <property name="meta.media.frame_rate_num">30</property>
+  <property name="meta.media.frame_rate_den">1</property>
+  <property name="source_fps">30.000000</property>
+  <property name="meta.media.colorspace">709</property>
+  <property name="meta.media.width">1130</property>
+  <property name="meta.media.height">846</property>
+  <property name="meta.media.top_field_first">0</property>
+  <property name="meta.media.progressive">1</property>
+ </producer>
+ <producer in="0" out="1031" id="slowmotion:5:2">
+  <property name="mlt_type">producer</property>
+  <property name="length">1032</property>
+  <property name="eof">pause</property>
+  <property name="resource">/media/sf_E_RemiCura/PROJETS/interactive_map_tracking.wiki/videos/full_presentation_merging/210_demo_simple_tracking_one_track.mp4?2</property>
+  <property name="aspect_ratio">1.000000</property>
+  <property name="mlt_service">framebuffer</property>
+ </producer>
+ <producer in="0" out="483" id="8">
+  <property name="mlt_type">producer</property>
+  <property name="length">484</property>
+  <property name="eof">pause</property>
+  <property name="resource">/media/sf_E_RemiCura/PROJETS/interactive_map_tracking.wiki/videos/full_presentation_merging/213_demo_simple_tracking_coloring_time_2.mp4</property>
+  <property name="meta.media.nb_streams">1</property>
+  <property name="meta.media.0.stream.type">video</property>
+  <property name="meta.media.0.stream.frame_rate">30.000000</property>
+  <property name="meta.media.0.stream.sample_aspect_ratio">0.000000</property>
+  <property name="meta.media.0.codec.frame_rate">60.000000</property>
+  <property name="meta.media.0.codec.pix_fmt">yuv420p</property>
+  <property name="meta.media.0.codec.sample_aspect_ratio">0.000000</property>
+  <property name="meta.media.0.codec.colorspace">709</property>
+  <property name="meta.media.0.codec.name">h264</property>
+  <property name="meta.media.0.codec.long_name">H.264 / AVC / MPEG-4 AVC / MPEG-4 part 10</property>
+  <property name="meta.media.0.codec.bit_rate">325881</property>
+  <property name="meta.attr.major_brand.markup">isom</property>
+  <property name="meta.attr.minor_version.markup">512</property>
+  <property name="meta.attr.compatible_brands.markup">isomiso2avc1mp41</property>
+  <property name="meta.attr.encoder.markup">Lavf56.24.101</property>
+  <property name="seekable">1</property>
+  <property name="meta.media.sample_aspect_num">1</property>
+  <property name="meta.media.sample_aspect_den">1</property>
+  <property name="aspect_ratio">1.000000</property>
+  <property name="audio_index">-1</property>
+  <property name="video_index">0</property>
+  <property name="mlt_service">avformat</property>
+  <property name="meta.media.frame_rate_num">30</property>
+  <property name="meta.media.frame_rate_den">1</property>
+  <property name="source_fps">30.000000</property>
+  <property name="meta.media.colorspace">709</property>
+  <property name="meta.media.width">1130</property>
+  <property name="meta.media.height">846</property>
+  <property name="meta.media.top_field_first">0</property>
+  <property name="meta.media.progressive">1</property>
+ </producer>
+ <producer in="0" out="120" id="slowmotion:8:4">
+  <property name="mlt_type">producer</property>
+  <property name="length">121</property>
+  <property name="eof">pause</property>
+  <property name="resource">/media/sf_E_RemiCura/PROJETS/interactive_map_tracking.wiki/videos/full_presentation_merging/213_demo_simple_tracking_coloring_time_2.mp4?4</property>
+  <property name="aspect_ratio">1.000000</property>
+  <property name="mlt_service">framebuffer</property>
+ </producer>
+ <producer in="0" out="497" id="slowmotion:12:2">
+  <property name="mlt_type">producer</property>
+  <property name="length">498</property>
+  <property name="eof">pause</property>
+  <property name="resource">/media/sf_E_RemiCura/PROJETS/interactive_map_tracking.wiki/videos/full_presentation_merging/223_demo_mu_tracking_visibility.mp4?2</property>
+  <property name="aspect_ratio">1.000000</property>
+  <property name="mlt_service">framebuffer</property>
+ </producer>
+ <producer in="0" out="465" id="15">
+  <property name="mlt_type">producer</property>
+  <property name="length">466</property>
+  <property name="eof">pause</property>
+  <property name="resource">/media/sf_E_RemiCura/PROJETS/interactive_map_tracking.wiki/videos/full_presentation_merging/226_mu_tracking_demo_warns_mu.mp4</property>
+  <property name="meta.media.nb_streams">1</property>
+  <property name="meta.media.0.stream.type">video</property>
+  <property name="meta.media.0.stream.frame_rate">30.000000</property>
+  <property name="meta.media.0.stream.sample_aspect_ratio">0.000000</property>
+  <property name="meta.media.0.codec.frame_rate">60.000000</property>
+  <property name="meta.media.0.codec.pix_fmt">yuv420p</property>
+  <property name="meta.media.0.codec.sample_aspect_ratio">0.000000</property>
+  <property name="meta.media.0.codec.colorspace">709</property>
+  <property name="meta.media.0.codec.name">h264</property>
+  <property name="meta.media.0.codec.long_name">H.264 / AVC / MPEG-4 AVC / MPEG-4 part 10</property>
+  <property name="meta.media.0.codec.bit_rate">578342</property>
+  <property name="meta.attr.major_brand.markup">isom</property>
+  <property name="meta.attr.minor_version.markup">512</property>
+  <property name="meta.attr.compatible_brands.markup">isomiso2avc1mp41</property>
+  <property name="meta.attr.encoder.markup">Lavf56.24.101</property>
+  <property name="seekable">1</property>
+  <property name="meta.media.sample_aspect_num">1</property>
+  <property name="meta.media.sample_aspect_den">1</property>
+  <property name="aspect_ratio">1.000000</property>
+  <property name="audio_index">-1</property>
+  <property name="video_index">0</property>
+  <property name="mlt_service">avformat</property>
+  <property name="meta.media.frame_rate_num">30</property>
+  <property name="meta.media.frame_rate_den">1</property>
+  <property name="source_fps">30.000000</property>
+  <property name="meta.media.colorspace">709</property>
+  <property name="meta.media.width">1130</property>
+  <property name="meta.media.height">846</property>
+  <property name="meta.media.top_field_first">0</property>
+  <property name="meta.media.progressive">1</property>
+ </producer>
+ <producer in="0" out="1413" id="17">
+  <property name="mlt_type">producer</property>
+  <property name="length">1414</property>
+  <property name="eof">pause</property>
+  <property name="resource">/media/sf_E_RemiCura/PROJETS/interactive_map_tracking.wiki/videos/full_presentation_merging/231_hex_grid_tracking_demo_1.mp4</property>
+  <property name="meta.media.nb_streams">1</property>
+  <property name="meta.media.0.stream.type">video</property>
+  <property name="meta.media.0.stream.frame_rate">30.000000</property>
+  <property name="meta.media.0.stream.sample_aspect_ratio">0.000000</property>
+  <property name="meta.media.0.codec.frame_rate">60.000000</property>
+  <property name="meta.media.0.codec.pix_fmt">yuv420p</property>
+  <property name="meta.media.0.codec.sample_aspect_ratio">0.000000</property>
+  <property name="meta.media.0.codec.colorspace">709</property>
+  <property name="meta.media.0.codec.name">h264</property>
+  <property name="meta.media.0.codec.long_name">H.264 / AVC / MPEG-4 AVC / MPEG-4 part 10</property>
+  <property name="meta.media.0.codec.bit_rate">637118</property>
+  <property name="meta.attr.major_brand.markup">isom</property>
+  <property name="meta.attr.minor_version.markup">512</property>
+  <property name="meta.attr.compatible_brands.markup">isomiso2avc1mp41</property>
+  <property name="meta.attr.encoder.markup">Lavf56.24.101</property>
+  <property name="seekable">1</property>
+  <property name="meta.media.sample_aspect_num">1</property>
+  <property name="meta.media.sample_aspect_den">1</property>
+  <property name="aspect_ratio">1.000000</property>
+  <property name="audio_index">-1</property>
+  <property name="video_index">0</property>
+  <property name="mlt_service">avformat</property>
+  <property name="meta.media.frame_rate_num">30</property>
+  <property name="meta.media.frame_rate_den">1</property>
+  <property name="source_fps">30.000000</property>
+  <property name="meta.media.colorspace">709</property>
+  <property name="meta.media.width">1130</property>
+  <property name="meta.media.height">846</property>
+  <property name="meta.media.top_field_first">0</property>
+  <property name="meta.media.progressive">1</property>
+ </producer>
+ <producer in="0" out="941" id="slowmotion:17:1.5">
+  <property name="mlt_type">producer</property>
+  <property name="length">942</property>
+  <property name="eof">pause</property>
+  <property name="resource">/media/sf_E_RemiCura/PROJETS/interactive_map_tracking.wiki/videos/full_presentation_merging/231_hex_grid_tracking_demo_1.mp4?1.5</property>
+  <property name="aspect_ratio">1.000000</property>
+  <property name="mlt_service">framebuffer</property>
+ </producer>
+ <producer in="0" out="706" id="slowmotion:17:2">
+  <property name="mlt_type">producer</property>
+  <property name="length">707</property>
+  <property name="eof">pause</property>
+  <property name="resource">/media/sf_E_RemiCura/PROJETS/interactive_map_tracking.wiki/videos/full_presentation_merging/231_hex_grid_tracking_demo_1.mp4?2</property>
+  <property name="aspect_ratio">1.000000</property>
+  <property name="mlt_service">framebuffer</property>
+ </producer>
+ <producer in="0" out="246" id="18">
+  <property name="mlt_type">producer</property>
+  <property name="length">247</property>
+  <property name="eof">pause</property>
+  <property name="resource">/media/sf_E_RemiCura/PROJETS/interactive_map_tracking.wiki/videos/full_presentation_merging/232_hex_grid_bonus_on_grid.mp4</property>
+  <property name="meta.media.nb_streams">1</property>
+  <property name="meta.media.0.stream.type">video</property>
+  <property name="meta.media.0.stream.frame_rate">30.000000</property>
+  <property name="meta.media.0.stream.sample_aspect_ratio">0.000000</property>
+  <property name="meta.media.0.codec.frame_rate">60.000000</property>
+  <property name="meta.media.0.codec.pix_fmt">yuv420p</property>
+  <property name="meta.media.0.codec.sample_aspect_ratio">0.000000</property>
+  <property name="meta.media.0.codec.colorspace">709</property>
+  <property name="meta.media.0.codec.name">h264</property>
+  <property name="meta.media.0.codec.long_name">H.264 / AVC / MPEG-4 AVC / MPEG-4 part 10</property>
+  <property name="meta.media.0.codec.bit_rate">266761</property>
+  <property name="meta.attr.major_brand.markup">isom</property>
+  <property name="meta.attr.minor_version.markup">512</property>
+  <property name="meta.attr.compatible_brands.markup">isomiso2avc1mp41</property>
+  <property name="meta.attr.encoder.markup">Lavf56.24.101</property>
+  <property name="seekable">1</property>
+  <property name="meta.media.sample_aspect_num">1</property>
+  <property name="meta.media.sample_aspect_den">1</property>
+  <property name="aspect_ratio">1.000000</property>
+  <property name="audio_index">-1</property>
+  <property name="video_index">0</property>
+  <property name="mlt_service">avformat</property>
+  <property name="meta.media.frame_rate_num">30</property>
+  <property name="meta.media.frame_rate_den">1</property>
+  <property name="source_fps">30.000000</property>
+  <property name="meta.media.colorspace">709</property>
+  <property name="meta.media.width">1130</property>
+  <property name="meta.media.height">846</property>
+  <property name="meta.media.top_field_first">0</property>
+  <property name="meta.media.progressive">1</property>
+ </producer>
+ <producer in="0" out="472" id="slowmotion:19:2">
+  <property name="mlt_type">producer</property>
+  <property name="length">473</property>
+  <property name="eof">pause</property>
+  <property name="resource">/media/sf_E_RemiCura/PROJETS/interactive_map_tracking.wiki/videos/full_presentation_merging/233_hex_grid_bonus_on_grid_demo_1.mp4?2</property>
+  <property name="aspect_ratio">1.000000</property>
+  <property name="mlt_service">framebuffer</property>
+ </producer>
+ <producer in="0" out="110" id="20">
+  <property name="mlt_type">producer</property>
+  <property name="length">111</property>
+  <property name="eof">pause</property>
+  <property name="resource">/media/sf_E_RemiCura/PROJETS/interactive_map_tracking.wiki/videos/full_presentation_merging/300_plan_auto_save_refresh.mp4</property>
+  <property name="meta.media.nb_streams">1</property>
+  <property name="meta.media.0.stream.type">video</property>
+  <property name="meta.media.0.stream.frame_rate">30.000000</property>
+  <property name="meta.media.0.stream.sample_aspect_ratio">0.000000</property>
+  <property name="meta.media.0.codec.frame_rate">60.000000</property>
+  <property name="meta.media.0.codec.pix_fmt">yuv420p</property>
+  <property name="meta.media.0.codec.sample_aspect_ratio">0.000000</property>
+  <property name="meta.media.0.codec.colorspace">709</property>
+  <property name="meta.media.0.codec.name">h264</property>
+  <property name="meta.media.0.codec.long_name">H.264 / AVC / MPEG-4 AVC / MPEG-4 part 10</property>
+  <property name="meta.media.0.codec.bit_rate">240574</property>
+  <property name="meta.attr.major_brand.markup">isom</property>
+  <property name="meta.attr.minor_version.markup">512</property>
+  <property name="meta.attr.compatible_brands.markup">isomiso2avc1mp41</property>
+  <property name="meta.attr.encoder.markup">Lavf56.24.101</property>
+  <property name="seekable">1</property>
+  <property name="meta.media.sample_aspect_num">1</property>
+  <property name="meta.media.sample_aspect_den">1</property>
+  <property name="aspect_ratio">1.000000</property>
+  <property name="audio_index">-1</property>
+  <property name="video_index">0</property>
+  <property name="mlt_service">avformat</property>
+  <property name="meta.media.frame_rate_num">30</property>
+  <property name="meta.media.frame_rate_den">1</property>
+  <property name="source_fps">30.000000</property>
+  <property name="meta.media.colorspace">709</property>
+  <property name="meta.media.width">1130</property>
+  <property name="meta.media.height">846</property>
+  <property name="meta.media.top_field_first">0</property>
+  <property name="meta.media.progressive">1</property>
+ </producer>
+ <producer in="0" out="154" id="21">
+  <property name="mlt_type">producer</property>
+  <property name="length">155</property>
+  <property name="eof">pause</property>
+  <property name="resource">/media/sf_E_RemiCura/PROJETS/interactive_map_tracking.wiki/videos/full_presentation_merging/301_autosr_explain.mp4</property>
+  <property name="meta.media.nb_streams">1</property>
+  <property name="meta.media.0.stream.type">video</property>
+  <property name="meta.media.0.stream.frame_rate">30.000000</property>
+  <property name="meta.media.0.stream.sample_aspect_ratio">0.000000</property>
+  <property name="meta.media.0.codec.frame_rate">60.000000</property>
+  <property name="meta.media.0.codec.pix_fmt">yuv420p</property>
+  <property name="meta.media.0.codec.sample_aspect_ratio">0.000000</property>
+  <property name="meta.media.0.codec.colorspace">709</property>
+  <property name="meta.media.0.codec.name">h264</property>
+  <property name="meta.media.0.codec.long_name">H.264 / AVC / MPEG-4 AVC / MPEG-4 part 10</property>
+  <property name="meta.media.0.codec.bit_rate">189100</property>
+  <property name="meta.attr.major_brand.markup">isom</property>
+  <property name="meta.attr.minor_version.markup">512</property>
+  <property name="meta.attr.compatible_brands.markup">isomiso2avc1mp41</property>
+  <property name="meta.attr.encoder.markup">Lavf56.24.101</property>
+  <property name="seekable">1</property>
+  <property name="meta.media.sample_aspect_num">1</property>
+  <property name="meta.media.sample_aspect_den">1</property>
+  <property name="aspect_ratio">1.000000</property>
+  <property name="audio_index">-1</property>
+  <property name="video_index">0</property>
+  <property name="mlt_service">avformat</property>
+  <property name="meta.media.frame_rate_num">30</property>
+  <property name="meta.media.frame_rate_den">1</property>
+  <property name="source_fps">30.000000</property>
+  <property name="meta.media.colorspace">709</property>
+  <property name="meta.media.width">1130</property>
+  <property name="meta.media.height">846</property>
+  <property name="meta.media.top_field_first">0</property>
+  <property name="meta.media.progressive">1</property>
+ </producer>
+ <producer in="0" out="167" id="22">
+  <property name="mlt_type">producer</property>
+  <property name="length">168</property>
+  <property name="eof">pause</property>
+  <property name="resource">/media/sf_E_RemiCura/PROJETS/interactive_map_tracking.wiki/videos/full_presentation_merging/302_autosr_explain_simple.mp4</property>
+  <property name="meta.media.nb_streams">1</property>
+  <property name="meta.media.0.stream.type">video</property>
+  <property name="meta.media.0.stream.frame_rate">30.000000</property>
+  <property name="meta.media.0.stream.sample_aspect_ratio">0.000000</property>
+  <property name="meta.media.0.codec.frame_rate">60.000000</property>
+  <property name="meta.media.0.codec.pix_fmt">yuv420p</property>
+  <property name="meta.media.0.codec.sample_aspect_ratio">0.000000</property>
+  <property name="meta.media.0.codec.colorspace">709</property>
+  <property name="meta.media.0.codec.name">h264</property>
+  <property name="meta.media.0.codec.long_name">H.264 / AVC / MPEG-4 AVC / MPEG-4 part 10</property>
+  <property name="meta.media.0.codec.bit_rate">188805</property>
+  <property name="meta.attr.major_brand.markup">isom</property>
+  <property name="meta.attr.minor_version.markup">512</property>
+  <property name="meta.attr.compatible_brands.markup">isomiso2avc1mp41</property>
+  <property name="meta.attr.encoder.markup">Lavf56.24.101</property>
+  <property name="seekable">1</property>
+  <property name="meta.media.sample_aspect_num">1</property>
+  <property name="meta.media.sample_aspect_den">1</property>
+  <property name="aspect_ratio">1.000000</property>
+  <property name="audio_index">-1</property>
+  <property name="video_index">0</property>
+  <property name="mlt_service">avformat</property>
+  <property name="meta.media.frame_rate_num">30</property>
+  <property name="meta.media.frame_rate_den">1</property>
+  <property name="source_fps">30.000000</property>
+  <property name="meta.media.colorspace">709</property>
+  <property name="meta.media.width">1130</property>
+  <property name="meta.media.height">846</property>
+  <property name="meta.media.top_field_first">0</property>
+  <property name="meta.media.progressive">1</property>
+ </producer>
+ <producer in="0" out="1057" id="23">
+  <property name="mlt_type">producer</property>
+  <property name="length">1058</property>
+  <property name="eof">pause</property>
+  <property name="resource">/media/sf_E_RemiCura/PROJETS/interactive_map_tracking.wiki/videos/full_presentation_merging/303_autosr_demo_simple_1.mp4</property>
+  <property name="meta.media.nb_streams">1</property>
+  <property name="meta.media.0.stream.type">video</property>
+  <property name="meta.media.0.stream.frame_rate">30.000000</property>
+  <property name="meta.media.0.stream.sample_aspect_ratio">0.000000</property>
+  <property name="meta.media.0.codec.frame_rate">60.000000</property>
+  <property name="meta.media.0.codec.pix_fmt">yuv420p</property>
+  <property name="meta.media.0.codec.sample_aspect_ratio">0.000000</property>
+  <property name="meta.media.0.codec.colorspace">709</property>
+  <property name="meta.media.0.codec.name">h264</property>
+  <property name="meta.media.0.codec.long_name">H.264 / AVC / MPEG-4 AVC / MPEG-4 part 10</property>
+  <property name="meta.media.0.codec.bit_rate">801525</property>
+  <property name="meta.attr.major_brand.markup">isom</property>
+  <property name="meta.attr.minor_version.markup">512</property>
+  <property name="meta.attr.compatible_brands.markup">isomiso2avc1mp41</property>
+  <property name="meta.attr.encoder.markup">Lavf56.24.101</property>
+  <property name="seekable">1</property>
+  <property name="meta.media.sample_aspect_num">1</property>
+  <property name="meta.media.sample_aspect_den">1</property>
+  <property name="aspect_ratio">1.000000</property>
+  <property name="audio_index">-1</property>
+  <property name="video_index">0</property>
+  <property name="mlt_service">avformat</property>
+  <property name="meta.media.frame_rate_num">30</property>
+  <property name="meta.media.frame_rate_den">1</property>
+  <property name="source_fps">30.000000</property>
+  <property name="meta.media.colorspace">709</property>
+  <property name="meta.media.width">1130</property>
+  <property name="meta.media.height">846</property>
+  <property name="meta.media.top_field_first">0</property>
+  <property name="meta.media.progressive">1</property>
+ </producer>
+ <producer in="0" out="528" id="slowmotion:23:2">
+  <property name="mlt_type">producer</property>
+  <property name="length">529</property>
+  <property name="eof">pause</property>
+  <property name="resource">/media/sf_E_RemiCura/PROJETS/interactive_map_tracking.wiki/videos/full_presentation_merging/303_autosr_demo_simple_1.mp4?2</property>
+  <property name="aspect_ratio">1.000000</property>
+  <property name="mlt_service">framebuffer</property>
+ </producer>
+ <producer in="0" out="208" id="slowmotion:24:2">
+  <property name="mlt_type">producer</property>
+  <property name="length">209</property>
+  <property name="eof">pause</property>
+  <property name="resource">/media/sf_E_RemiCura/PROJETS/interactive_map_tracking.wiki/videos/full_presentation_merging/304_autosr_demo_simple_2.mp4?2</property>
+  <property name="aspect_ratio">1.000000</property>
+  <property name="mlt_service">framebuffer</property>
+ </producer>
+ <producer in="0" out="418" id="24">
+  <property name="mlt_type">producer</property>
+  <property name="length">419</property>
+  <property name="eof">pause</property>
+  <property name="resource">/media/sf_E_RemiCura/PROJETS/interactive_map_tracking.wiki/videos/full_presentation_merging/304_autosr_demo_simple_2.mp4</property>
+  <property name="meta.media.nb_streams">1</property>
+  <property name="meta.media.0.stream.type">video</property>
+  <property name="meta.media.0.stream.frame_rate">30.000000</property>
+  <property name="meta.media.0.stream.sample_aspect_ratio">0.000000</property>
+  <property name="meta.media.0.codec.frame_rate">60.000000</property>
+  <property name="meta.media.0.codec.pix_fmt">yuv420p</property>
+  <property name="meta.media.0.codec.sample_aspect_ratio">0.000000</property>
+  <property name="meta.media.0.codec.colorspace">709</property>
+  <property name="meta.media.0.codec.name">h264</property>
+  <property name="meta.media.0.codec.long_name">H.264 / AVC / MPEG-4 AVC / MPEG-4 part 10</property>
+  <property name="meta.media.0.codec.bit_rate">309916</property>
+  <property name="meta.attr.major_brand.markup">isom</property>
+  <property name="meta.attr.minor_version.markup">512</property>
+  <property name="meta.attr.compatible_brands.markup">isomiso2avc1mp41</property>
+  <property name="meta.attr.encoder.markup">Lavf56.24.101</property>
+  <property name="seekable">1</property>
+  <property name="meta.media.sample_aspect_num">1</property>
+  <property name="meta.media.sample_aspect_den">1</property>
+  <property name="aspect_ratio">1.000000</property>
+  <property name="audio_index">-1</property>
+  <property name="video_index">0</property>
+  <property name="mlt_service">avformat</property>
+  <property name="meta.media.frame_rate_num">30</property>
+  <property name="meta.media.frame_rate_den">1</property>
+  <property name="source_fps">30.000000</property>
+  <property name="meta.media.colorspace">709</property>
+  <property name="meta.media.width">1130</property>
+  <property name="meta.media.height">846</property>
+  <property name="meta.media.top_field_first">0</property>
+  <property name="meta.media.progressive">1</property>
+ </producer>
+ <playlist id="playlist4">
+  <blank length="112"/>
+  <entry in="0" out="154" producer="2"/>
+  <blank length="156"/>
+  <entry in="0" out="145" producer="4"/>
+  <blank length="78"/>
+  <entry in="81" out="223" producer="slowmotion:5:2"/>
+  <blank length="188"/>
+  <entry in="478" out="522" producer="slowmotion:5:2"/>
+  <blank length="86"/>
+  <entry in="478" out="522" producer="slowmotion:5:2"/>
+  <blank length="5"/>
+  <entry in="506" out="522" producer="slowmotion:5:2"/>
+  <blank length="833"/>
+  <entry in="0" out="124" producer="8"/>
+  <entry in="31" out="78" producer="slowmotion:8:4"/>
+  <entry in="318" out="473" producer="8"/>
+  <blank length="1212"/>
+  <entry in="0" out="116" producer="12"/>
+  <blank length="215"/>
+  <entry in="166" out="212" producer="slowmotion:12:2"/>
+  <blank length="228"/>
+  <entry in="858" out="995" producer="12"/>
+  <blank length="656"/>
+  <entry in="0" out="404" producer="15"/>
+  <blank length="231"/>
+  <entry in="0" out="193" producer="17"/>
+  <entry in="129" out="331" producer="slowmotion:17:1.5"/>
+  <entry in="249" out="305" producer="slowmotion:17:2"/>
+  <blank length="426"/>
+  <entry in="0" out="204" producer="18"/>
+  <entry in="0" out="122" producer="slowmotion:19:2"/>
+  <blank length="58"/>
+  <entry in="0" out="97" producer="20"/>
+  <entry in="0" out="142" producer="21"/>
+  <entry in="0" out="113" producer="22"/>
+  <blank length="178"/>
+  <entry in="265" out="395" producer="23"/>
+  <entry in="198" out="371" producer="slowmotion:23:2"/>
+  <blank length="207"/>
+  <entry in="66" out="162" producer="slowmotion:24:2"/>
+  <entry in="326" out="418" producer="24"/>
+ </playlist>
+ <producer in="0" out="111" id="1">
+  <property name="mlt_type">producer</property>
+  <property name="length">112</property>
+  <property name="eof">pause</property>
+  <property name="resource">/media/sf_E_RemiCura/PROJETS/interactive_map_tracking.wiki/videos/full_presentation_merging/110_covers.mp4</property>
+  <property name="meta.media.nb_streams">1</property>
+  <property name="meta.media.0.stream.type">video</property>
+  <property name="meta.media.0.stream.frame_rate">30.000000</property>
+  <property name="meta.media.0.stream.sample_aspect_ratio">0.000000</property>
+  <property name="meta.media.0.codec.frame_rate">60.000000</property>
+  <property name="meta.media.0.codec.pix_fmt">yuv420p</property>
+  <property name="meta.media.0.codec.sample_aspect_ratio">0.000000</property>
+  <property name="meta.media.0.codec.colorspace">709</property>
+  <property name="meta.media.0.codec.name">h264</property>
+  <property name="meta.media.0.codec.long_name">H.264 / AVC / MPEG-4 AVC / MPEG-4 part 10</property>
+  <property name="meta.media.0.codec.bit_rate">490520</property>
+  <property name="meta.attr.major_brand.markup">isom</property>
+  <property name="meta.attr.minor_version.markup">512</property>
+  <property name="meta.attr.compatible_brands.markup">isomiso2avc1mp41</property>
+  <property name="meta.attr.encoder.markup">Lavf56.24.101</property>
+  <property name="seekable">1</property>
+  <property name="meta.media.sample_aspect_num">1</property>
+  <property name="meta.media.sample_aspect_den">1</property>
+  <property name="aspect_ratio">1.000000</property>
+  <property name="audio_index">-1</property>
+  <property name="video_index">0</property>
+  <property name="mlt_service">avformat</property>
+  <property name="meta.media.frame_rate_num">30</property>
+  <property name="meta.media.frame_rate_den">1</property>
+  <property name="source_fps">30.000000</property>
+  <property name="meta.media.colorspace">709</property>
+  <property name="meta.media.width">1130</property>
+  <property name="meta.media.height">846</property>
+  <property name="meta.media.top_field_first">0</property>
+  <property name="meta.media.progressive">1</property>
+ </producer>
+ <producer in="0" out="213" id="3">
+  <property name="mlt_type">producer</property>
+  <property name="length">214</property>
+  <property name="eof">pause</property>
+  <property name="resource">/media/sf_E_RemiCura/PROJETS/interactive_map_tracking.wiki/videos/full_presentation_merging/200_plan_tracking.mp4</property>
+  <property name="meta.media.nb_streams">1</property>
+  <property name="meta.media.0.stream.type">video</property>
+  <property name="meta.media.0.stream.frame_rate">30.000000</property>
+  <property name="meta.media.0.stream.sample_aspect_ratio">0.000000</property>
+  <property name="meta.media.0.codec.frame_rate">60.000000</property>
+  <property name="meta.media.0.codec.pix_fmt">yuv420p</property>
+  <property name="meta.media.0.codec.sample_aspect_ratio">0.000000</property>
+  <property name="meta.media.0.codec.colorspace">709</property>
+  <property name="meta.media.0.codec.name">h264</property>
+  <property name="meta.media.0.codec.long_name">H.264 / AVC / MPEG-4 AVC / MPEG-4 part 10</property>
+  <property name="meta.media.0.codec.bit_rate">267313</property>
+  <property name="meta.attr.major_brand.markup">isom</property>
+  <property name="meta.attr.minor_version.markup">512</property>
+  <property name="meta.attr.compatible_brands.markup">isomiso2avc1mp41</property>
+  <property name="meta.attr.encoder.markup">Lavf56.24.101</property>
+  <property name="seekable">1</property>
+  <property name="meta.media.sample_aspect_num">1</property>
+  <property name="meta.media.sample_aspect_den">1</property>
+  <property name="aspect_ratio">1.000000</property>
+  <property name="audio_index">-1</property>
+  <property name="video_index">0</property>
+  <property name="mlt_service">avformat</property>
+  <property name="meta.media.frame_rate_num">30</property>
+  <property name="meta.media.frame_rate_den">1</property>
+  <property name="source_fps">30.000000</property>
+  <property name="meta.media.colorspace">709</property>
+  <property name="meta.media.width">1130</property>
+  <property name="meta.media.height">846</property>
+  <property name="meta.media.top_field_first">0</property>
+  <property name="meta.media.progressive">1</property>
+ </producer>
+ <producer in="0" out="2063" id="5">
+  <property name="mlt_type">producer</property>
+  <property name="length">2064</property>
+  <property name="eof">pause</property>
+  <property name="resource">/media/sf_E_RemiCura/PROJETS/interactive_map_tracking.wiki/videos/full_presentation_merging/210_demo_simple_tracking_one_track.mp4</property>
+  <property name="meta.media.nb_streams">1</property>
+  <property name="meta.media.0.stream.type">video</property>
+  <property name="meta.media.0.stream.frame_rate">30.000000</property>
+  <property name="meta.media.0.stream.sample_aspect_ratio">0.000000</property>
+  <property name="meta.media.0.codec.frame_rate">60.000000</property>
+  <property name="meta.media.0.codec.pix_fmt">yuv420p</property>
+  <property name="meta.media.0.codec.sample_aspect_ratio">0.000000</property>
+  <property name="meta.media.0.codec.colorspace">709</property>
+  <property name="meta.media.0.codec.name">h264</property>
+  <property name="meta.media.0.codec.long_name">H.264 / AVC / MPEG-4 AVC / MPEG-4 part 10</property>
+  <property name="meta.media.0.codec.bit_rate">378237</property>
+  <property name="meta.attr.major_brand.markup">isom</property>
+  <property name="meta.attr.minor_version.markup">512</property>
+  <property name="meta.attr.compatible_brands.markup">isomiso2avc1mp41</property>
+  <property name="meta.attr.encoder.markup">Lavf56.24.101</property>
+  <property name="seekable">1</property>
+  <property name="meta.media.sample_aspect_num">1</property>
+  <property name="meta.media.sample_aspect_den">1</property>
+  <property name="aspect_ratio">1.000000</property>
+  <property name="audio_index">-1</property>
+  <property name="video_index">0</property>
+  <property name="mlt_service">avformat</property>
+  <property name="meta.media.frame_rate_num">30</property>
+  <property name="meta.media.frame_rate_den">1</property>
+  <property name="source_fps">30.000000</property>
+  <property name="meta.media.colorspace">709</property>
+  <property name="meta.media.width">1130</property>
+  <property name="meta.media.height">846</property>
+  <property name="meta.media.top_field_first">0</property>
+  <property name="meta.media.progressive">1</property>
+ </producer>
+ <producer in="0" out="479" id="7">
+  <property name="mlt_type">producer</property>
+  <property name="length">480</property>
+  <property name="eof">pause</property>
+  <property name="resource">/media/sf_E_RemiCura/PROJETS/interactive_map_tracking.wiki/videos/full_presentation_merging/212_demo_simple_tracking_coloring_time_1.mp4</property>
+  <property name="meta.media.nb_streams">1</property>
+  <property name="meta.media.0.stream.type">video</property>
+  <property name="meta.media.0.stream.frame_rate">30.000000</property>
+  <property name="meta.media.0.stream.sample_aspect_ratio">0.000000</property>
+  <property name="meta.media.0.codec.frame_rate">60.000000</property>
+  <property name="meta.media.0.codec.pix_fmt">yuv420p</property>
+  <property name="meta.media.0.codec.sample_aspect_ratio">0.000000</property>
+  <property name="meta.media.0.codec.colorspace">709</property>
+  <property name="meta.media.0.codec.name">h264</property>
+  <property name="meta.media.0.codec.long_name">H.264 / AVC / MPEG-4 AVC / MPEG-4 part 10</property>
+  <property name="meta.media.0.codec.bit_rate">407332</property>
+  <property name="meta.attr.major_brand.markup">isom</property>
+  <property name="meta.attr.minor_version.markup">512</property>
+  <property name="meta.attr.compatible_brands.markup">isomiso2avc1mp41</property>
+  <property name="meta.attr.encoder.markup">Lavf56.24.101</property>
+  <property name="seekable">1</property>
+  <property name="meta.media.sample_aspect_num">1</property>
+  <property name="meta.media.sample_aspect_den">1</property>
+  <property name="aspect_ratio">1.000000</property>
+  <property name="audio_index">-1</property>
+  <property name="video_index">0</property>
+  <property name="mlt_service">avformat</property>
+  <property name="meta.media.frame_rate_num">30</property>
+  <property name="meta.media.frame_rate_den">1</property>
+  <property name="source_fps">30.000000</property>
+  <property name="meta.media.colorspace">709</property>
+  <property name="meta.media.width">1130</property>
+  <property name="meta.media.height">846</property>
+  <property name="meta.media.top_field_first">0</property>
+  <property name="meta.media.progressive">1</property>
+ </producer>
+ <producer in="0" out="239" id="slowmotion:7:2">
+  <property name="mlt_type">producer</property>
+  <property name="length">240</property>
+  <property name="eof">pause</property>
+  <property name="resource">/media/sf_E_RemiCura/PROJETS/interactive_map_tracking.wiki/videos/full_presentation_merging/212_demo_simple_tracking_coloring_time_1.mp4?2</property>
+  <property name="aspect_ratio">1.000000</property>
+  <property name="mlt_service">framebuffer</property>
+ </producer>
+ <producer in="0" out="237" id="9">
+  <property name="mlt_type">producer</property>
+  <property name="length">238</property>
+  <property name="eof">pause</property>
+  <property name="resource">/media/sf_E_RemiCura/PROJETS/interactive_map_tracking.wiki/videos/full_presentation_merging/220_multi_tracking_sumup.mp4</property>
+  <property name="meta.media.nb_streams">1</property>
+  <property name="meta.media.0.stream.type">video</property>
+  <property name="meta.media.0.stream.frame_rate">30.000000</property>
+  <property name="meta.media.0.stream.sample_aspect_ratio">0.000000</property>
+  <property name="meta.media.0.codec.frame_rate">60.000000</property>
+  <property name="meta.media.0.codec.pix_fmt">yuv420p</property>
+  <property name="meta.media.0.codec.sample_aspect_ratio">0.000000</property>
+  <property name="meta.media.0.codec.colorspace">709</property>
+  <property name="meta.media.0.codec.name">h264</property>
+  <property name="meta.media.0.codec.long_name">H.264 / AVC / MPEG-4 AVC / MPEG-4 part 10</property>
+  <property name="meta.media.0.codec.bit_rate">205466</property>
+  <property name="meta.attr.major_brand.markup">isom</property>
+  <property name="meta.attr.minor_version.markup">512</property>
+  <property name="meta.attr.compatible_brands.markup">isomiso2avc1mp41</property>
+  <property name="meta.attr.encoder.markup">Lavf56.24.101</property>
+  <property name="seekable">1</property>
+  <property name="meta.media.sample_aspect_num">1</property>
+  <property name="meta.media.sample_aspect_den">1</property>
+  <property name="aspect_ratio">1.000000</property>
+  <property name="audio_index">-1</property>
+  <property name="video_index">0</property>
+  <property name="mlt_service">avformat</property>
+  <property name="meta.media.frame_rate_num">30</property>
+  <property name="meta.media.frame_rate_den">1</property>
+  <property name="source_fps">30.000000</property>
+  <property name="meta.media.colorspace">709</property>
+  <property name="meta.media.width">1130</property>
+  <property name="meta.media.height">846</property>
+  <property name="meta.media.top_field_first">0</property>
+  <property name="meta.media.progressive">1</property>
+ </producer>
+ <producer in="0" out="547" id="slowmotion:10:2">
+  <property name="mlt_type">producer</property>
+  <property name="length">548</property>
+  <property name="eof">pause</property>
+  <property name="resource">/media/sf_E_RemiCura/PROJETS/interactive_map_tracking.wiki/videos/full_presentation_merging/221_demo_mu_tracking_simple.mp4?2</property>
+  <property name="aspect_ratio">1.000000</property>
+  <property name="mlt_service">framebuffer</property>
+ </producer>
+ <producer in="0" out="1095" id="10">
+  <property name="mlt_type">producer</property>
+  <property name="length">1096</property>
+  <property name="eof">pause</property>
+  <property name="resource">/media/sf_E_RemiCura/PROJETS/interactive_map_tracking.wiki/videos/full_presentation_merging/221_demo_mu_tracking_simple.mp4</property>
+  <property name="meta.media.nb_streams">1</property>
+  <property name="meta.media.0.stream.type">video</property>
+  <property name="meta.media.0.stream.frame_rate">30.000000</property>
+  <property name="meta.media.0.stream.sample_aspect_ratio">0.000000</property>
+  <property name="meta.media.0.codec.frame_rate">60.000000</property>
+  <property name="meta.media.0.codec.pix_fmt">yuv420p</property>
+  <property name="meta.media.0.codec.sample_aspect_ratio">0.000000</property>
+  <property name="meta.media.0.codec.colorspace">709</property>
+  <property name="meta.media.0.codec.name">h264</property>
+  <property name="meta.media.0.codec.long_name">H.264 / AVC / MPEG-4 AVC / MPEG-4 part 10</property>
+  <property name="meta.media.0.codec.bit_rate">393185</property>
+  <property name="meta.attr.major_brand.markup">isom</property>
+  <property name="meta.attr.minor_version.markup">512</property>
+  <property name="meta.attr.compatible_brands.markup">isomiso2avc1mp41</property>
+  <property name="meta.attr.encoder.markup">Lavf56.24.101</property>
+  <property name="seekable">1</property>
+  <property name="meta.media.sample_aspect_num">1</property>
+  <property name="meta.media.sample_aspect_den">1</property>
+  <property name="aspect_ratio">1.000000</property>
+  <property name="audio_index">-1</property>
+  <property name="video_index">0</property>
+  <property name="mlt_service">avformat</property>
+  <property name="meta.media.frame_rate_num">30</property>
+  <property name="meta.media.frame_rate_den">1</property>
+  <property name="source_fps">30.000000</property>
+  <property name="meta.media.colorspace">709</property>
+  <property name="meta.media.width">1130</property>
+  <property name="meta.media.height">846</property>
+  <property name="meta.media.top_field_first">0</property>
+  <property name="meta.media.progressive">1</property>
+ </producer>
+ <producer in="0" out="184" id="11">
+  <property name="mlt_type">producer</property>
+  <property name="length">185</property>
+  <property name="eof">pause</property>
+  <property name="resource">/media/sf_E_RemiCura/PROJETS/interactive_map_tracking.wiki/videos/full_presentation_merging/222_mu_tracking_explain_vbox.mp4</property>
+  <property name="meta.media.nb_streams">1</property>
+  <property name="meta.media.0.stream.type">video</property>
+  <property name="meta.media.0.stream.frame_rate">30.000000</property>
+  <property name="meta.media.0.stream.sample_aspect_ratio">0.000000</property>
+  <property name="meta.media.0.codec.frame_rate">60.000000</property>
+  <property name="meta.media.0.codec.pix_fmt">yuv420p</property>
+  <property name="meta.media.0.codec.sample_aspect_ratio">0.000000</property>
+  <property name="meta.media.0.codec.colorspace">709</property>
+  <property name="meta.media.0.codec.name">h264</property>
+  <property name="meta.media.0.codec.long_name">H.264 / AVC / MPEG-4 AVC / MPEG-4 part 10</property>
+  <property name="meta.media.0.codec.bit_rate">163865</property>
+  <property name="meta.attr.major_brand.markup">isom</property>
+  <property name="meta.attr.minor_version.markup">512</property>
+  <property name="meta.attr.compatible_brands.markup">isomiso2avc1mp41</property>
+  <property name="meta.attr.encoder.markup">Lavf56.24.101</property>
+  <property name="seekable">1</property>
+  <property name="meta.media.sample_aspect_num">1</property>
+  <property name="meta.media.sample_aspect_den">1</property>
+  <property name="aspect_ratio">1.000000</property>
+  <property name="audio_index">-1</property>
+  <property name="video_index">0</property>
+  <property name="mlt_service">avformat</property>
+  <property name="meta.media.frame_rate_num">30</property>
+  <property name="meta.media.frame_rate_den">1</property>
+  <property name="source_fps">30.000000</property>
+  <property name="meta.media.colorspace">709</property>
+  <property name="meta.media.width">1130</property>
+  <property name="meta.media.height">846</property>
+  <property name="meta.media.top_field_first">0</property>
+  <property name="meta.media.progressive">1</property>
+ </producer>
+ <producer in="0" out="303" id="13">
+  <property name="mlt_type">producer</property>
+  <property name="length">304</property>
+  <property name="eof">pause</property>
+  <property name="resource">/media/sf_E_RemiCura/PROJETS/interactive_map_tracking.wiki/videos/full_presentation_merging/224_mu_tracking_explain_warning.mp4</property>
+  <property name="meta.media.nb_streams">1</property>
+  <property name="meta.media.0.stream.type">video</property>
+  <property name="meta.media.0.stream.frame_rate">30.000000</property>
+  <property name="meta.media.0.stream.sample_aspect_ratio">0.000000</property>
+  <property name="meta.media.0.codec.frame_rate">60.000000</property>
+  <property name="meta.media.0.codec.pix_fmt">yuv420p</property>
+  <property name="meta.media.0.codec.sample_aspect_ratio">0.000000</property>
+  <property name="meta.media.0.codec.colorspace">709</property>
+  <property name="meta.media.0.codec.name">h264</property>
+  <property name="meta.media.0.codec.long_name">H.264 / AVC / MPEG-4 AVC / MPEG-4 part 10</property>
+  <property name="meta.media.0.codec.bit_rate">197511</property>
+  <property name="meta.attr.major_brand.markup">isom</property>
+  <property name="meta.attr.minor_version.markup">512</property>
+  <property name="meta.attr.compatible_brands.markup">isomiso2avc1mp41</property>
+  <property name="meta.attr.encoder.markup">Lavf56.24.101</property>
+  <property name="seekable">1</property>
+  <property name="meta.media.sample_aspect_num">1</property>
+  <property name="meta.media.sample_aspect_den">1</property>
+  <property name="aspect_ratio">1.000000</property>
+  <property name="audio_index">-1</property>
+  <property name="video_index">0</property>
+  <property name="mlt_service">avformat</property>
+  <property name="meta.media.frame_rate_num">30</property>
+  <property name="meta.media.frame_rate_den">1</property>
+  <property name="source_fps">30.000000</property>
+  <property name="meta.media.colorspace">709</property>
+  <property name="meta.media.width">1130</property>
+  <property name="meta.media.height">846</property>
+  <property name="meta.media.top_field_first">0</property>
+  <property name="meta.media.progressive">1</property>
+ </producer>
+ <producer in="0" out="267" id="slowmotion:14:2">
+  <property name="mlt_type">producer</property>
+  <property name="length">268</property>
+  <property name="eof">pause</property>
+  <property name="resource">/media/sf_E_RemiCura/PROJETS/interactive_map_tracking.wiki/videos/full_presentation_merging/225_mu_tracking_demo_warns_su.mp4?2</property>
+  <property name="aspect_ratio">1.000000</property>
+  <property name="mlt_service">framebuffer</property>
+ </producer>
+ <producer in="0" out="535" id="14">
+  <property name="mlt_type">producer</property>
+  <property name="length">536</property>
+  <property name="eof">pause</property>
+  <property name="resource">/media/sf_E_RemiCura/PROJETS/interactive_map_tracking.wiki/videos/full_presentation_merging/225_mu_tracking_demo_warns_su.mp4</property>
+  <property name="meta.media.nb_streams">1</property>
+  <property name="meta.media.0.stream.type">video</property>
+  <property name="meta.media.0.stream.frame_rate">30.000000</property>
+  <property name="meta.media.0.stream.sample_aspect_ratio">0.000000</property>
+  <property name="meta.media.0.codec.frame_rate">60.000000</property>
+  <property name="meta.media.0.codec.pix_fmt">yuv420p</property>
+  <property name="meta.media.0.codec.sample_aspect_ratio">0.000000</property>
+  <property name="meta.media.0.codec.colorspace">709</property>
+  <property name="meta.media.0.codec.name">h264</property>
+  <property name="meta.media.0.codec.long_name">H.264 / AVC / MPEG-4 AVC / MPEG-4 part 10</property>
+  <property name="meta.media.0.codec.bit_rate">417769</property>
+  <property name="meta.attr.major_brand.markup">isom</property>
+  <property name="meta.attr.minor_version.markup">512</property>
+  <property name="meta.attr.compatible_brands.markup">isomiso2avc1mp41</property>
+  <property name="meta.attr.encoder.markup">Lavf56.24.101</property>
+  <property name="seekable">1</property>
+  <property name="meta.media.sample_aspect_num">1</property>
+  <property name="meta.media.sample_aspect_den">1</property>
+  <property name="aspect_ratio">1.000000</property>
+  <property name="audio_index">-1</property>
+  <property name="video_index">0</property>
+  <property name="mlt_service">avformat</property>
+  <property name="meta.media.frame_rate_num">30</property>
+  <property name="meta.media.frame_rate_den">1</property>
+  <property name="source_fps">30.000000</property>
+  <property name="meta.media.colorspace">709</property>
+  <property name="meta.media.width">1130</property>
+  <property name="meta.media.height">846</property>
+  <property name="meta.media.top_field_first">0</property>
+  <property name="meta.media.progressive">1</property>
+ </producer>
+ <producer in="0" out="231" id="16">
+  <property name="mlt_type">producer</property>
+  <property name="length">232</property>
+  <property name="eof">pause</property>
+  <property name="resource">/media/sf_E_RemiCura/PROJETS/interactive_map_tracking.wiki/videos/full_presentation_merging/230_hex_grid_tracking_sumup.mp4</property>
+  <property name="meta.media.nb_streams">1</property>
+  <property name="meta.media.0.stream.type">video</property>
+  <property name="meta.media.0.stream.frame_rate">30.000000</property>
+  <property name="meta.media.0.stream.sample_aspect_ratio">0.000000</property>
+  <property name="meta.media.0.codec.frame_rate">60.000000</property>
+  <property name="meta.media.0.codec.pix_fmt">yuv420p</property>
+  <property name="meta.media.0.codec.sample_aspect_ratio">0.000000</property>
+  <property name="meta.media.0.codec.colorspace">709</property>
+  <property name="meta.media.0.codec.name">h264</property>
+  <property name="meta.media.0.codec.long_name">H.264 / AVC / MPEG-4 AVC / MPEG-4 part 10</property>
+  <property name="meta.media.0.codec.bit_rate">218712</property>
+  <property name="meta.attr.major_brand.markup">isom</property>
+  <property name="meta.attr.minor_version.markup">512</property>
+  <property name="meta.attr.compatible_brands.markup">isomiso2avc1mp41</property>
+  <property name="meta.attr.encoder.markup">Lavf56.24.101</property>
+  <property name="seekable">1</property>
+  <property name="meta.media.sample_aspect_num">1</property>
+  <property name="meta.media.sample_aspect_den">1</property>
+  <property name="aspect_ratio">1.000000</property>
+  <property name="audio_index">-1</property>
+  <property name="video_index">0</property>
+  <property name="mlt_service">avformat</property>
+  <property name="meta.media.frame_rate_num">30</property>
+  <property name="meta.media.frame_rate_den">1</property>
+  <property name="source_fps">30.000000</property>
+  <property name="meta.media.colorspace">709</property>
+  <property name="meta.media.width">1130</property>
+  <property name="meta.media.height">846</property>
+  <property name="meta.media.top_field_first">0</property>
+  <property name="meta.media.progressive">1</property>
+ </producer>
+ <producer in="0" out="352" id="slowmotion:17:4">
+  <property name="mlt_type">producer</property>
+  <property name="length">353</property>
+  <property name="eof">pause</property>
+  <property name="resource">/media/sf_E_RemiCura/PROJETS/interactive_map_tracking.wiki/videos/full_presentation_merging/231_hex_grid_tracking_demo_1.mp4?4</property>
+  <property name="aspect_ratio">1.000000</property>
+  <property name="mlt_service">framebuffer</property>
+ </producer>
+ <producer in="0" out="945" id="19">
+  <property name="mlt_type">producer</property>
+  <property name="length">946</property>
+  <property name="eof">pause</property>
+  <property name="resource">/media/sf_E_RemiCura/PROJETS/interactive_map_tracking.wiki/videos/full_presentation_merging/233_hex_grid_bonus_on_grid_demo_1.mp4</property>
+  <property name="meta.media.nb_streams">1</property>
+  <property name="meta.media.0.stream.type">video</property>
+  <property name="meta.media.0.stream.frame_rate">30.000000</property>
+  <property name="meta.media.0.stream.sample_aspect_ratio">0.000000</property>
+  <property name="meta.media.0.codec.frame_rate">60.000000</property>
+  <property name="meta.media.0.codec.pix_fmt">yuv420p</property>
+  <property name="meta.media.0.codec.sample_aspect_ratio">0.000000</property>
+  <property name="meta.media.0.codec.colorspace">709</property>
+  <property name="meta.media.0.codec.name">h264</property>
+  <property name="meta.media.0.codec.long_name">H.264 / AVC / MPEG-4 AVC / MPEG-4 part 10</property>
+  <property name="meta.media.0.codec.bit_rate">1006037</property>
+  <property name="meta.attr.major_brand.markup">isom</property>
+  <property name="meta.attr.minor_version.markup">512</property>
+  <property name="meta.attr.compatible_brands.markup">isomiso2avc1mp41</property>
+  <property name="meta.attr.encoder.markup">Lavf56.24.101</property>
+  <property name="seekable">1</property>
+  <property name="meta.media.sample_aspect_num">1</property>
+  <property name="meta.media.sample_aspect_den">1</property>
+  <property name="aspect_ratio">1.000000</property>
+  <property name="audio_index">-1</property>
+  <property name="video_index">0</property>
+  <property name="mlt_service">avformat</property>
+  <property name="meta.media.frame_rate_num">30</property>
+  <property name="meta.media.frame_rate_den">1</property>
+  <property name="source_fps">30.000000</property>
+  <property name="meta.media.colorspace">709</property>
+  <property name="meta.media.width">1130</property>
+  <property name="meta.media.height">846</property>
+  <property name="meta.media.top_field_first">0</property>
+  <property name="meta.media.progressive">1</property>
+ </producer>
+ <producer in="0" out="704" id="slowmotion:23:1.5">
+  <property name="mlt_type">producer</property>
+  <property name="length">705</property>
+  <property name="eof">pause</property>
+  <property name="resource">/media/sf_E_RemiCura/PROJETS/interactive_map_tracking.wiki/videos/full_presentation_merging/303_autosr_demo_simple_1.mp4?1.5</property>
+  <property name="aspect_ratio">1.000000</property>
+  <property name="mlt_service">framebuffer</property>
+ </producer>
+ <producer in="0" out="163" id="25">
+  <property name="mlt_type">producer</property>
+  <property name="length">164</property>
+  <property name="eof">pause</property>
+  <property name="resource">/media/sf_E_RemiCura/PROJETS/interactive_map_tracking.wiki/videos/full_presentation_merging/310_autosr_explain_complex.mp4</property>
+  <property name="meta.media.nb_streams">1</property>
+  <property name="meta.media.0.stream.type">video</property>
+  <property name="meta.media.0.stream.frame_rate">30.000000</property>
+  <property name="meta.media.0.stream.sample_aspect_ratio">0.000000</property>
+  <property name="meta.media.0.codec.frame_rate">60.000000</property>
+  <property name="meta.media.0.codec.pix_fmt">yuv420p</property>
+  <property name="meta.media.0.codec.sample_aspect_ratio">0.000000</property>
+  <property name="meta.media.0.codec.colorspace">709</property>
+  <property name="meta.media.0.codec.name">h264</property>
+  <property name="meta.media.0.codec.long_name">H.264 / AVC / MPEG-4 AVC / MPEG-4 part 10</property>
+  <property name="meta.media.0.codec.bit_rate">195390</property>
+  <property name="meta.attr.major_brand.markup">isom</property>
+  <property name="meta.attr.minor_version.markup">512</property>
+  <property name="meta.attr.compatible_brands.markup">isomiso2avc1mp41</property>
+  <property name="meta.attr.encoder.markup">Lavf56.24.101</property>
+  <property name="seekable">1</property>
+  <property name="meta.media.sample_aspect_num">1</property>
+  <property name="meta.media.sample_aspect_den">1</property>
+  <property name="aspect_ratio">1.000000</property>
+  <property name="audio_index">-1</property>
+  <property name="video_index">0</property>
+  <property name="mlt_service">avformat</property>
+  <property name="meta.media.frame_rate_num">30</property>
+  <property name="meta.media.frame_rate_den">1</property>
+  <property name="source_fps">30.000000</property>
+  <property name="meta.media.colorspace">709</property>
+  <property name="meta.media.width">1130</property>
+  <property name="meta.media.height">846</property>
+  <property name="meta.media.top_field_first">0</property>
+  <property name="meta.media.progressive">1</property>
+ </producer>
+ <producer in="0" out="318" id="26">
+  <property name="mlt_type">producer</property>
+  <property name="length">319</property>
+  <property name="eof">pause</property>
+  <property name="resource">/media/sf_E_RemiCura/PROJETS/interactive_map_tracking.wiki/videos/full_presentation_merging/311_autosr_demo_complex.mp4</property>
+  <property name="meta.media.nb_streams">1</property>
+  <property name="meta.media.0.stream.type">video</property>
+  <property name="meta.media.0.stream.frame_rate">30.000000</property>
+  <property name="meta.media.0.stream.sample_aspect_ratio">0.000000</property>
+  <property name="meta.media.0.codec.frame_rate">60.000000</property>
+  <property name="meta.media.0.codec.pix_fmt">yuv420p</property>
+  <property name="meta.media.0.codec.sample_aspect_ratio">0.000000</property>
+  <property name="meta.media.0.codec.colorspace">709</property>
+  <property name="meta.media.0.codec.name">h264</property>
+  <property name="meta.media.0.codec.long_name">H.264 / AVC / MPEG-4 AVC / MPEG-4 part 10</property>
+  <property name="meta.media.0.codec.bit_rate">693803</property>
+  <property name="meta.attr.major_brand.markup">isom</property>
+  <property name="meta.attr.minor_version.markup">512</property>
+  <property name="meta.attr.compatible_brands.markup">isomiso2avc1mp41</property>
+  <property name="meta.attr.encoder.markup">Lavf56.24.101</property>
+  <property name="seekable">1</property>
+  <property name="meta.media.sample_aspect_num">1</property>
+  <property name="meta.media.sample_aspect_den">1</property>
+  <property name="aspect_ratio">1.000000</property>
+  <property name="audio_index">-1</property>
+  <property name="video_index">0</property>
+  <property name="mlt_service">avformat</property>
+  <property name="meta.media.frame_rate_num">30</property>
+  <property name="meta.media.frame_rate_den">1</property>
+  <property name="source_fps">30.000000</property>
+  <property name="meta.media.colorspace">709</property>
+  <property name="meta.media.width">1130</property>
+  <property name="meta.media.height">846</property>
+  <property name="meta.media.top_field_first">0</property>
+  <property name="meta.media.progressive">1</property>
+ </producer>
+ <playlist id="playlist5">
+  <entry in="0" out="111" producer="1"/>
+  <blank length="155"/>
+  <entry in="0" out="155" producer="3"/>
+  <blank length="146"/>
+  <entry in="84" out="161" producer="5"/>
+  <blank length="142"/>
+  <entry in="554" out="579" producer="5"/>
+  <entry in="688" out="851" producer="5"/>
+  <entry in="480" out="579" producer="slowmotion:5:2"/>
+  <entry in="580" out="686" producer="slowmotion:5:2"/>
+  <entry in="1374" out="1727" producer="5"/>
+  <entry in="1782" out="1894" producer="5"/>
+  <entry in="947" out="1005" producer="slowmotion:5:2"/>
+  <entry in="2013" out="2063" producer="5"/>
+  <entry in="0" out="82" producer="7"/>
+  <entry in="107" out="209" producer="slowmotion:7:2"/>
+  <entry in="420" out="479" producer="7"/>
+  <blank length="329"/>
+  <entry in="0" out="237" producer="9"/>
+  <entry in="23" out="104" producer="slowmotion:10:2"/>
+  <entry in="211" out="325" producer="10"/>
+  <entry in="369" out="685" producer="10"/>
+  <entry in="808" out="1083" producer="10"/>
+  <entry in="0" out="184" producer="11"/>
+  <blank length="744"/>
+  <entry in="0" out="247" producer="13"/>
+  <entry in="0" out="104" producer="slowmotion:14:2"/>
+  <entry in="210" out="513" producer="14"/>
+  <blank length="403"/>
+  <entry in="0" out="231" producer="16"/>
+  <blank length="454"/>
+  <entry in="613" out="821" producer="17"/>
+  <entry in="205" out="316" producer="slowmotion:17:4"/>
+  <entry in="1270" out="1374" producer="17"/>
+  <blank length="327"/>
+  <entry in="247" out="305" producer="19">
+   <filter id="freeze">
+    <property name="track">0</property>
+    <property name="frame">1</property>
+    <property name="freeze_after">0</property>
+    <property name="freeze_before">0</property>
+    <property name="mlt_type">filter</property>
+    <property name="mlt_service">freeze</property>
+    <property name="kdenlive_id">freeze</property>
+    <property name="tag">freeze</property>
+    <property name="kdenlive_ix">1</property>
+   </filter>
+  </entry>
+  <blank length="355"/>
+  <entry in="0" out="93" producer="23"/>
+  <entry in="47" out="131" producer="slowmotion:23:2"/>
+  <blank length="304"/>
+  <entry in="496" out="704" producer="slowmotion:23:1.5"/>
+  <blank length="188"/>
+  <entry in="0" out="163" producer="25"/>
+  <entry in="0" out="318" producer="26"/>
+ </playlist>
+ <tractor title="Anonymous Submission" global_feed="1" in="0" out="8570" id="maintractor">
+  <property name="meta.volume">1</property>
+  <track producer="black_track"/>
+  <track hide="video" producer="playlist1"/>
+  <track hide="video" producer="playlist2"/>
+  <track producer="playlist3"/>
+  <track producer="playlist4"/>
+  <track producer="playlist5"/>
+  <transition in="0" out="0" id="transition0">
+   <property name="a_track">1</property>
+   <property name="b_track">2</property>
+   <property name="mlt_type">transition</property>
+   <property name="mlt_service">mix</property>
+   <property name="always_active">1</property>
+   <property name="combine">1</property>
+   <property name="internal_added">237</property>
+  </transition>
+  <transition in="0" out="0" id="transition1">
+   <property name="a_track">1</property>
+   <property name="b_track">3</property>
+   <property name="mlt_type">transition</property>
+   <property name="mlt_service">mix</property>
+   <property name="always_active">1</property>
+   <property name="combine">1</property>
+   <property name="internal_added">237</property>
+  </transition>
+  <transition in="0" out="0" id="transition2">
+   <property name="a_track">1</property>
+   <property name="b_track">4</property>
+   <property name="mlt_type">transition</property>
+   <property name="mlt_service">mix</property>
+   <property name="always_active">1</property>
+   <property name="combine">1</property>
+   <property name="internal_added">237</property>
+  </transition>
+  <transition in="0" out="0" id="transition3">
+   <property name="a_track">1</property>
+   <property name="b_track">5</property>
+   <property name="mlt_type">transition</property>
+   <property name="mlt_service">mix</property>
+   <property name="always_active">1</property>
+   <property name="combine">1</property>
+   <property name="internal_added">237</property>
+  </transition>
+ </tractor>
+ <kdenlivedoc profile="hdv_1080_50i" kdenliveversion="0.8.2.1" version="0.88" projectfolder="/home/remi/kdenlive">
+  <customeffects/>
+  <documentproperties documentid="1425916993559" renderdestination="" renderrescalewidth="1024" proxyextension="ts" generateproxy="0" proxyimageminsize="2000" rendertctype="0" verticalzoom="1" renderprofile="MPEG-4" renderrescaleheight="768" zonein="0" renderrescale="1" renderscanning="0" renderurl="/media/sf_E_RemiCura/PROJETS/interactive_map_tracking.wiki/videos/rendering_HQ.mp4" rendertwopass="0" renderplay="0" position="0" proxyminsize="1000" renderstartguide="-1" zoom="9" renderratio="1" rendercategory="MPEG-4" zoneout="100" renderzone="0" renderendguide="-1" renderexportaudio="0" proxyparams="-f mpegts -acodec libmp3lame -ac 2 -ab 128k -ar 48000 -vcodec mpeg2video -g 5 -deinterlace -s 480x270 -vb 400k" enableproxy="0" generateimageproxy="0" renderguide="0" rendertcoverlay="0"/>
+  <documentnotes>&lt;!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.0//EN" "http://www.w3.org/TR/REC-html40/strict.dtd">
+&lt;html>&lt;head>&lt;meta name="qrichtext" content="1" />&lt;style type="text/css">
+p, li { white-space: pre-wrap; }
+&lt;/style>&lt;/head>&lt;body style=" font-family:'Sans Serif'; font-size:8pt; font-weight:400; font-style:normal;">
+&lt;p style="-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;">&lt;br />&lt;/p>&lt;/body>&lt;/html></documentnotes>
+  <profileinfo width="1440" display_aspect_den="9" frame_rate_den="1" description="HDV 1440x1080i 25 fps" height="1080" frame_rate_num="25" display_aspect_num="16" progressive="0" sample_aspect_num="4" sample_aspect_den="3"/>
+  <tracksinfo>
+   <trackinfo blind="1" mute="0" locked="0" trackname="Audio 2" type="audio"/>
+   <trackinfo blind="1" mute="0" locked="0" trackname="Audio 1" type="audio"/>
+   <trackinfo blind="0" mute="0" locked="0" trackname="Video 3"/>
+   <trackinfo blind="0" mute="0" locked="0" trackname="Video 2"/>
+   <trackinfo blind="0" mute="0" locked="0" trackname="Video 1"/>
+  </tracksinfo>
+  <kdenlive_producer audio_max="0" id="1" pix_fmt="yuv420p" default_video="0" fps="30.000000" name="110_covers.mp4" colorspace="709" videocodec="H.264 / AVC / MPEG-4 AVC / MPEG-4 part 10" resource="/media/sf_E_RemiCura/PROJETS/interactive_map_tracking.wiki/videos/full_presentation_merging/110_covers.mp4" default_audio="-1" duration="112" file_hash="b3f68247247217c3bb32c2fad3f2de53" aspect_ratio="1.000000" channels="0" frequency="0" video_max="0" type="2" frame_size="1130x846" file_size="277276"/>
+  <kdenlive_producer audio_max="0" id="2" pix_fmt="yuv420p" default_video="0" fps="30.000000" name="111_2_features.mp4" colorspace="709" videocodec="H.264 / AVC / MPEG-4 AVC / MPEG-4 part 10" resource="/media/sf_E_RemiCura/PROJETS/interactive_map_tracking.wiki/videos/full_presentation_merging/111_2_features.mp4" default_audio="-1" duration="176" file_hash="61e01a504f8d98627c0c81a192b166ac" aspect_ratio="1.000000" channels="0" frequency="0" video_max="0" type="2" frame_size="1130x846" file_size="163884"/>
+  <kdenlive_producer audio_max="0" id="3" pix_fmt="yuv420p" default_video="0" fps="30.000000" name="200_plan_tracking.mp4" colorspace="709" videocodec="H.264 / AVC / MPEG-4 AVC / MPEG-4 part 10" resource="/media/sf_E_RemiCura/PROJETS/interactive_map_tracking.wiki/videos/full_presentation_merging/200_plan_tracking.mp4" default_audio="-1" duration="214" file_hash="cdb85d647bca37c16c2a295e5660df96" aspect_ratio="1.000000" channels="0" frequency="0" video_max="0" type="2" frame_size="1130x846" file_size="289216"/>
+  <kdenlive_producer audio_max="0" id="4" pix_fmt="yuv420p" default_video="0" fps="30.000000" name="201_SImple_tracking_sumup.mp4" colorspace="709" videocodec="H.264 / AVC / MPEG-4 AVC / MPEG-4 part 10" resource="/media/sf_E_RemiCura/PROJETS/interactive_map_tracking.wiki/videos/full_presentation_merging/201_SImple_tracking_sumup.mp4" default_audio="-1" duration="229" file_hash="32db1ea1d3e49f6264f3f69ba300cc0c" aspect_ratio="1.000000" channels="0" frequency="0" video_max="0" type="2" frame_size="1130x846" file_size="265027"/>
+  <kdenlive_producer audio_max="0" id="5" pix_fmt="yuv420p" default_video="0" fps="30.000000" name="210_demo_simple_tracking_one_track.mp4" colorspace="709" videocodec="H.264 / AVC / MPEG-4 AVC / MPEG-4 part 10" resource="/media/sf_E_RemiCura/PROJETS/interactive_map_tracking.wiki/videos/full_presentation_merging/210_demo_simple_tracking_one_track.mp4" default_audio="-1" duration="2064" file_hash="0762ccbaa39917d11a78115159be50ce" aspect_ratio="1.000000" channels="0" frequency="0" video_max="0" type="2" frame_size="1130x846" file_size="3916127"/>
+  <kdenlive_producer audio_max="0" id="6" pix_fmt="yuv420p" default_video="0" fps="30.000000" name="211_demo_simple_tracking_async.mp4" colorspace="709" videocodec="H.264 / AVC / MPEG-4 AVC / MPEG-4 part 10" resource="/media/sf_E_RemiCura/PROJETS/interactive_map_tracking.wiki/videos/full_presentation_merging/211_demo_simple_tracking_async.mp4" default_audio="-1" duration="491" file_hash="c135f49a136758feb3b1a7b268bbba4a" aspect_ratio="1.000000" channels="0" frequency="0" video_max="0" type="2" frame_size="1130x846" file_size="1084061"/>
+  <kdenlive_producer audio_max="0" id="7" pix_fmt="yuv420p" default_video="0" fps="30.000000" name="212_demo_simple_tracking_coloring_time_1.mp4" colorspace="709" videocodec="H.264 / AVC / MPEG-4 AVC / MPEG-4 part 10" resource="/media/sf_E_RemiCura/PROJETS/interactive_map_tracking.wiki/videos/full_presentation_merging/212_demo_simple_tracking_coloring_time_1.mp4" default_audio="-1" duration="480" file_hash="82796abd27c8ee42d4fff69c4dada575" aspect_ratio="1.000000" channels="0" frequency="0" video_max="0" type="2" frame_size="1130x846" file_size="982430"/>
+  <kdenlive_producer audio_max="0" id="8" pix_fmt="yuv420p" default_video="0" fps="30.000000" name="213_demo_simple_tracking_coloring_time_2.mp4" colorspace="709" videocodec="H.264 / AVC / MPEG-4 AVC / MPEG-4 part 10" resource="/media/sf_E_RemiCura/PROJETS/interactive_map_tracking.wiki/videos/full_presentation_merging/213_demo_simple_tracking_coloring_time_2.mp4" default_audio="-1" duration="484" file_hash="d7e0ced59fd035a074263014c684c25b" aspect_ratio="1.000000" channels="0" frequency="0" video_max="0" type="2" frame_size="1130x846" file_size="792056"/>
+  <kdenlive_producer audio_max="0" id="9" pix_fmt="yuv420p" default_video="0" fps="30.000000" name="220_multi_tracking_sumup.mp4" colorspace="709" videocodec="H.264 / AVC / MPEG-4 AVC / MPEG-4 part 10" resource="/media/sf_E_RemiCura/PROJETS/interactive_map_tracking.wiki/videos/full_presentation_merging/220_multi_tracking_sumup.mp4" default_audio="-1" duration="238" file_hash="9b2f4722144434894f8f0287bef26cdc" aspect_ratio="1.000000" channels="0" frequency="0" video_max="0" type="2" frame_size="1130x846" file_size="246813"/>
+  <kdenlive_producer audio_max="0" id="10" pix_fmt="yuv420p" default_video="0" fps="30.000000" name="221_demo_mu_tracking_simple.mp4" colorspace="709" videocodec="H.264 / AVC / MPEG-4 AVC / MPEG-4 part 10" resource="/media/sf_E_RemiCura/PROJETS/interactive_map_tracking.wiki/videos/full_presentation_merging/221_demo_mu_tracking_simple.mp4" default_audio="-1" duration="1096" file_hash="6952b589d1802700605ac110d8525502" aspect_ratio="1.000000" channels="0" frequency="0" video_max="0" type="2" frame_size="1130x846" file_size="2162102"/>
+  <kdenlive_producer audio_max="0" id="11" pix_fmt="yuv420p" default_video="0" fps="30.000000" name="222_mu_tracking_explain_vbox.mp4" colorspace="709" videocodec="H.264 / AVC / MPEG-4 AVC / MPEG-4 part 10" resource="/media/sf_E_RemiCura/PROJETS/interactive_map_tracking.wiki/videos/full_presentation_merging/222_mu_tracking_explain_vbox.mp4" default_audio="-1" duration="185" file_hash="158dae13ef97a5f8b86050ef94868b5e" aspect_ratio="1.000000" channels="0" frequency="0" video_max="0" type="2" frame_size="1130x846" file_size="153968"/>
+  <kdenlive_producer audio_max="0" id="12" pix_fmt="yuv420p" default_video="0" fps="30.000000" name="223_demo_mu_tracking_visibility.mp4" colorspace="709" videocodec="H.264 / AVC / MPEG-4 AVC / MPEG-4 part 10" resource="/media/sf_E_RemiCura/PROJETS/interactive_map_tracking.wiki/videos/full_presentation_merging/223_demo_mu_tracking_visibility.mp4" default_audio="-1" duration="996" file_hash="604ca3f01350d5e6907ad174b49ecab6" aspect_ratio="1.000000" channels="0" frequency="0" video_max="0" type="2" frame_size="1130x846" file_size="3091363"/>
+  <kdenlive_producer audio_max="0" id="13" pix_fmt="yuv420p" default_video="0" fps="30.000000" name="224_mu_tracking_explain_warning.mp4" colorspace="709" videocodec="H.264 / AVC / MPEG-4 AVC / MPEG-4 part 10" resource="/media/sf_E_RemiCura/PROJETS/interactive_map_tracking.wiki/videos/full_presentation_merging/224_mu_tracking_explain_warning.mp4" default_audio="-1" duration="304" file_hash="3a142b8134372a1a338644563d49e325" aspect_ratio="1.000000" channels="0" frequency="0" video_max="0" type="2" frame_size="1130x846" file_size="302664"/>
+  <kdenlive_producer audio_max="0" id="14" pix_fmt="yuv420p" default_video="0" fps="30.000000" name="225_mu_tracking_demo_warns_su.mp4" colorspace="709" videocodec="H.264 / AVC / MPEG-4 AVC / MPEG-4 part 10" resource="/media/sf_E_RemiCura/PROJETS/interactive_map_tracking.wiki/videos/full_presentation_merging/225_mu_tracking_demo_warns_su.mp4" default_audio="-1" duration="536" file_hash="ea720767c43ac4278b518ffee18d1081" aspect_ratio="1.000000" channels="0" frequency="0" video_max="0" type="2" frame_size="1130x846" file_size="1124433"/>
+  <kdenlive_producer audio_max="0" id="15" pix_fmt="yuv420p" default_video="0" fps="30.000000" name="226_mu_tracking_demo_warns_mu.mp4" colorspace="709" videocodec="H.264 / AVC / MPEG-4 AVC / MPEG-4 part 10" resource="/media/sf_E_RemiCura/PROJETS/interactive_map_tracking.wiki/videos/full_presentation_merging/226_mu_tracking_demo_warns_mu.mp4" default_audio="-1" duration="466" file_hash="0c74fa438562250b325e6c412547c34e" aspect_ratio="1.000000" channels="0" frequency="0" video_max="0" type="2" frame_size="1130x846" file_size="1352548"/>
+  <kdenlive_producer audio_max="0" id="16" pix_fmt="yuv420p" default_video="0" fps="30.000000" name="230_hex_grid_tracking_sumup.mp4" colorspace="709" videocodec="H.264 / AVC / MPEG-4 AVC / MPEG-4 part 10" resource="/media/sf_E_RemiCura/PROJETS/interactive_map_tracking.wiki/videos/full_presentation_merging/230_hex_grid_tracking_sumup.mp4" default_audio="-1" duration="232" file_hash="a6c58cf6c05f0fea51b0727c681406ed" aspect_ratio="1.000000" channels="0" frequency="0" video_max="0" type="2" frame_size="1130x846" file_size="256191"/>
+  <kdenlive_producer audio_max="0" id="17" pix_fmt="yuv420p" default_video="0" fps="30.000000" name="231_hex_grid_tracking_demo_1.mp4" colorspace="709" videocodec="H.264 / AVC / MPEG-4 AVC / MPEG-4 part 10" resource="/media/sf_E_RemiCura/PROJETS/interactive_map_tracking.wiki/videos/full_presentation_merging/231_hex_grid_tracking_demo_1.mp4" default_audio="-1" duration="1414" file_hash="7a66fb71dc3ba7edd35466041b549e8f" aspect_ratio="1.000000" channels="0" frequency="0" video_max="0" type="2" frame_size="1130x846" file_size="4512656"/>
+  <kdenlive_producer audio_max="0" id="18" pix_fmt="yuv420p" default_video="0" fps="30.000000" name="232_hex_grid_bonus_on_grid.mp4" colorspace="709" videocodec="H.264 / AVC / MPEG-4 AVC / MPEG-4 part 10" resource="/media/sf_E_RemiCura/PROJETS/interactive_map_tracking.wiki/videos/full_presentation_merging/232_hex_grid_bonus_on_grid.mp4" default_audio="-1" duration="247" file_hash="980e19ff540155aa8588deb08d0b3e90" aspect_ratio="1.000000" channels="0" frequency="0" video_max="0" type="2" frame_size="1130x846" file_size="332127"/>
+  <kdenlive_producer audio_max="0" id="19" pix_fmt="yuv420p" default_video="0" fps="30.000000" name="233_hex_grid_bonus_on_grid_demo_1.mp4" colorspace="709" videocodec="H.264 / AVC / MPEG-4 AVC / MPEG-4 part 10" resource="/media/sf_E_RemiCura/PROJETS/interactive_map_tracking.wiki/videos/full_presentation_merging/233_hex_grid_bonus_on_grid_demo_1.mp4" default_audio="-1" duration="946" file_hash="294225959843b5dabfc9eeb2f173ecb2" aspect_ratio="1.000000" channels="0" frequency="0" video_max="0" type="2" frame_size="1130x846" file_size="4767351"/>
+  <kdenlive_producer audio_max="0" id="20" pix_fmt="yuv420p" default_video="0" fps="30.000000" name="300_plan_auto_save_refresh.mp4" colorspace="709" videocodec="H.264 / AVC / MPEG-4 AVC / MPEG-4 part 10" resource="/media/sf_E_RemiCura/PROJETS/interactive_map_tracking.wiki/videos/full_presentation_merging/300_plan_auto_save_refresh.mp4" default_audio="-1" duration="111" file_hash="4b676fe9f84b9270cb2f4e9dbcbb11e0" aspect_ratio="1.000000" channels="0" frequency="0" video_max="0" type="2" frame_size="1130x846" file_size="135675"/>
+  <kdenlive_producer audio_max="0" id="21" pix_fmt="yuv420p" default_video="0" fps="30.000000" name="301_autosr_explain.mp4" colorspace="709" videocodec="H.264 / AVC / MPEG-4 AVC / MPEG-4 part 10" resource="/media/sf_E_RemiCura/PROJETS/interactive_map_tracking.wiki/videos/full_presentation_merging/301_autosr_explain.mp4" default_audio="-1" duration="155" file_hash="2b0d91ab69f7f0d9f321eec5c0b9d64e" aspect_ratio="1.000000" channels="0" frequency="0" video_max="0" type="2" frame_size="1130x846" file_size="148907"/>
+  <kdenlive_producer audio_max="0" id="22" pix_fmt="yuv420p" default_video="0" fps="30.000000" name="302_autosr_explain_simple.mp4" colorspace="709" videocodec="H.264 / AVC / MPEG-4 AVC / MPEG-4 part 10" resource="/media/sf_E_RemiCura/PROJETS/interactive_map_tracking.wiki/videos/full_presentation_merging/302_autosr_explain_simple.mp4" default_audio="-1" duration="168" file_hash="af42fd4bbe27a3c86d9c98a8a7d92004" aspect_ratio="1.000000" channels="0" frequency="0" video_max="0" type="2" frame_size="1130x846" file_size="160537"/>
+  <kdenlive_producer audio_max="0" id="23" pix_fmt="yuv420p" default_video="0" fps="30.000000" name="303_autosr_demo_simple_1.mp4" colorspace="709" videocodec="H.264 / AVC / MPEG-4 AVC / MPEG-4 part 10" resource="/media/sf_E_RemiCura/PROJETS/interactive_map_tracking.wiki/videos/full_presentation_merging/303_autosr_demo_simple_1.mp4" default_audio="-1" duration="1058" file_hash="bf597dc5ad1be3f6177e66eee822dd5c" aspect_ratio="1.000000" channels="0" frequency="0" video_max="0" type="2" frame_size="1130x846" file_size="4247390"/>
+  <kdenlive_producer audio_max="0" id="24" pix_fmt="yuv420p" default_video="0" fps="30.000000" name="304_autosr_demo_simple_2.mp4" colorspace="709" videocodec="H.264 / AVC / MPEG-4 AVC / MPEG-4 part 10" resource="/media/sf_E_RemiCura/PROJETS/interactive_map_tracking.wiki/videos/full_presentation_merging/304_autosr_demo_simple_2.mp4" default_audio="-1" duration="419" file_hash="3bdb9a74273561cbc4b803bc16de5f8f" aspect_ratio="1.000000" channels="0" frequency="0" video_max="0" type="2" frame_size="1130x846" file_size="652371"/>
+  <kdenlive_producer audio_max="0" id="25" pix_fmt="yuv420p" default_video="0" fps="30.000000" name="310_autosr_explain_complex.mp4" colorspace="709" videocodec="H.264 / AVC / MPEG-4 AVC / MPEG-4 part 10" resource="/media/sf_E_RemiCura/PROJETS/interactive_map_tracking.wiki/videos/full_presentation_merging/310_autosr_explain_complex.mp4" default_audio="-1" duration="164" file_hash="5693ba55cffbe4839d137261eb95c016" aspect_ratio="1.000000" channels="0" frequency="0" video_max="0" type="2" frame_size="1130x846" file_size="162807"/>
+  <kdenlive_producer audio_max="0" id="26" pix_fmt="yuv420p" default_video="0" fps="30.000000" name="311_autosr_demo_complex.mp4" colorspace="709" videocodec="H.264 / AVC / MPEG-4 AVC / MPEG-4 part 10" resource="/media/sf_E_RemiCura/PROJETS/interactive_map_tracking.wiki/videos/full_presentation_merging/311_autosr_demo_complex.mp4" default_audio="-1" duration="319" file_hash="7b99ee7986c37939fb131115b96c8c60" aspect_ratio="1.000000" channels="0" frequency="0" video_max="0" type="2" frame_size="1130x846" file_size="1109564"/>
+  <kdenlive_producer audio_max="0" id="27" default_video="0" name="Slideshow Clip" softness="0" crop="0" in="0" resource="/media/sf_E_RemiCura/PROJETS/interactive_map_tracking.wiki/videos/full_presentation_merging/.all.png" default_audio="0" luma_duration="25" duration="15000" ttl="0" aspect_ratio="1.000000" channels="0" frequency="0" out="0" video_max="0" fade="0" type="7" loop="0" frame_size="418x173"/>
+  <markers/>
+  <groups/>
+ </kdenlivedoc>
+</mlt>
