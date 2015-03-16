@@ -1,0 +1,108 @@
+﻿script for video
+S1
+WElcome to the Interactive Map Tracking QGIS plugin video.
+We are going to demonstrate the use and interest of this plugin
+
+S2
+First you can try this plugin directly from the QGIS plugin manager.
+Second, this plugin has 2 independant feature, you get to choose which one you use
+
+S3
+The first fature is the ability to track the camera position of a QGIS user.
+We demonstrate 3 scenarios using tracking
+
+S4
+The first scenario is a simple single-user tracking 
+
+S5 
+We open QGIS and display some dummy data.
+We are going to keep track of user camera within a shapefile
+We configure the plugin by enabling tracking
+Then we choose in which QGIS layer we are going to save the user track.
+We only track when the user is zoomed enough by setting a threshold scale
+The plugin allows to browse the online doc.
+As long as the user view scale is bigger than threshold, the plugin doesn't track
+When the user has zoomed enough, the screen extent is saved into the selected layer.
+Here it is the green rectangle.
+The plugin save the screen extent, and also an user_id and a writing_time
+
+The tracking is done asynchronously so it doesn't slow QGIS.
+We can for instance colour the tracked camera extent with the writing time.
+We then see the user camera movmement.
+
+S6
+Now we demonstrate multi-user tracking with a PostGISlayer.
+Each user as a unique user_id.
+We round the tracked screen extent to better represent a realistic edition area
+
+S7
+We use the same dummy building data
+We enable tracking and check that we track into the correct PostGIS layer
+As before, the tracking starts only when the user has sufficient zoom.
+Now remember that an inbase trigger rounds the screen extent in dark green.
+
+S8
+For this demonstration, we have a second user that is also being tracked.
+The first user is in dark green, the second user in light green
+
+There is what the first user sees.
+Now we switch to the second user
+Note that he sees where the first user is
+The second user is tracked
+
+We switch to first user
+He sees what the second user just did
+
+S9
+Now we add a mecanism for conflict detection
+We detect self conflict, when we come back to a place where we already went
+We detect multi-conflict, where two users are working on the same place
+
+Let's illustrate self-conflict
+The dark green geometries show that we already worked in this place.
+If we return to this place, we are automatically warned
+
+Now the mutli-user conflict
+We are going on a place where the second user has been working recently.
+Again, we are automatically warned
+
+S10
+Now another advanced tracking demo.
+The idea is to visually see what has been done and what remains to do.
+For this we generate a red grid. When we work on a place, the grid locally becomes blue.
+
+First we generate an hexagonal grid
+We use a postgis layer with triggers that automatically generate the grid.
+We define the cell size, and a small text for futur reference.
+
+All the cells are red, which means all remain to do
+Now when we start tracking on the area, the concerned cells are automatically updated and marked as "done", in blue
+
+S11
+As a bonus, the grid can be easily extended or reduced, will retaining the todo/done information.
+Not that there are no cell duplication
+
+S12
+Lets emphasise that it is the in base trigger on the green polygon that update the grid
+
+S13
+Now lets talk about the second feature, the auto save refresh for PostGIS layer
+
+S14
+The idea is that a postGIS layer change may trigger actions on other postgis layer.
+
+S15
+For this simple example, a change on a polygon layer will trigger the synchronisation of the grid
+
+S16
+We activate the auto save refresh feature.
+The change in polygon layer is automaticvally saved and sent to the postGIS database. It triggers the creation of the grid.
+Then the plugin refresh QGIS view
+
+S17 
+Triggers are extremly powerfull.
+Here, we only change one point, and it automatically recompute all the other geometries
+
+S18
+We activate the feature and move only the center node of one layer.
+It affects all the other layers automatically, and instantaneously
