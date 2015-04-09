@@ -14,23 +14,70 @@ We implemented a signal manager trough 2 design pattern:
  * relatively efficient
  * easy to extend (customize) for other signals
 
-# How to use it 
-For a user perspective, 
-we first get the signal manager
+# HowTo : Use SignalsManager [USER]
 
-    self.signals_manager = SignalsManager.getInstance()
-then we add a signal to a group of the signal manager
-    self.signals_manager.add_timeout(self.qtimer,  # QObject (QTimer)
-        self.slot_timeout_qtimer,  # slot when QTimer is timeout
-        "QTIMER")  # group
-it is then possible to disconnect this signal
+First retrieve a (unique) instance from SignalsManager:
+    
+    from signalsmanager import SignalsManager
+    signals_manager = SignalsManager.instance()
 
-    self.signals_manager.disconnect(self.qt_dlg, "currentIndexChanged (const QString &)")
+A signal in our manager is identified by a pair of QObject and signal's signature
 
-or to disconnect the whole signal group
+Then to add a signal (QObject+Signature), we can use:
 
-    # disconnect all signals ("GUI", "QTIMER", ...)
-    self.signals_manager.disconnect_all() 
+* Generic method :
+```python
+SignalsManager.add(
+	Object QT <class 'PyQt4.QtCore.QObject'>, 
+	Signature du Signal <type 'str'>, 
+	Slot pour gérer le signal <type 'function'>, 
+	Nom du groupe pour la gestion de ce signal <type 'str'>, 
+	Connection du signal ? <type 'bool'> = True)
+```
+
+-> Example:
+```python
+SignalsManager_manager.add(
+	qt_dlg,	# QObject from GUI QDialog
+	"currentIndexChanged (const QString &)",	# signature of Signal
+	self.slot_currentIndexChanged,	# slot to connect
+	"GUI")	# group name
+```
+					
+* Specialized method for 'click' signal (use in QT GUI):
+```python
+SignalsManager.add_clicked(	
+	QObject	<class 'PyQt4.QtCore.QObject'>,
+	Slot	<type 'function'>,
+	Group	<type 'str'>,
+	Connection du signal ? <type 'bool'> = True)
+```
+* Specialized method for 'timeout' signal (used for QTimer):
+```python
+SignalsManager.add_timeout(	
+	QObject	<class 'PyQt4.QtCore.QObject'>,
+	Slot	<type 'function'>,
+	Group	<type 'str'>,
+	Connection du signal ? <type 'bool'> = True)
+```
+
+By default, signals are automatically connected (action 'connect')
+
+Then we can execute differents actions on signals in SignalsManager.
+Right now (current implementation) we can:
+* connect/disconnect
+* start/stop (work on QTimer)
+
+For each action, we can perform the action on one single QObject+Signal, a group of signals,
+or on all signals (presents in SignalsManager):
+* ```python <action>( <class 'PyQt4.QtCore.QObject'>, [<type 'str'>, ...] )```
+* ```python <action>_all( [...] )```
+* ```python <action>_group( [...], group_name <type 'str')```
+
+-> Example: 
+
+```python self.signals_manager.disconnect_group("GUI")	# disconnect all signals in "GUI" group ```
+
 #(advanced) relevant files for dev
  - to extend
    * `signalsmanager.py` : file to define actions and classes 
