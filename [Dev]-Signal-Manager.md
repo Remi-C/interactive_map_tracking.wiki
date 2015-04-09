@@ -17,17 +17,17 @@ We implemented a signal manager trough 2 design pattern:
 # HowTo : Use SignalsManager [USER]
 
 First retrieve a (unique) instance from SignalsManager:
-    
+```python    
     from signalsmanager import SignalsManager
     signals_manager = SignalsManager.instance()
-
+```
 A signal in our manager is identified by a pair of QObject and signal's signature
 
 Then to add a signal (QObject+Signature), we can use:
 
 * Generic method :
 ```python
-SignalsManager.add(
+signals_manager.add(
 	Object QT <class 'PyQt4.QtCore.QObject'>, 
 	Signal's Signature <type 'str'>, 
 	Slot to connect <type 'function'>, 
@@ -37,7 +37,7 @@ SignalsManager.add(
 
 -> Example:
 ```python
-SignalsManager_manager.add(
+signals_manager.add(
 	qt_dlg,	# QObject from GUI QDialog
 	"currentIndexChanged (const QString &)",	# Signal's signature
 	self.slot_currentIndexChanged,	# slot to connect
@@ -46,7 +46,7 @@ SignalsManager_manager.add(
 					
 * Specialized method for 'click' signal (use in QT GUI):
 ```python
-SignalsManager.add_clicked(	
+signals_manager.add_clicked(	
 	QObject	<class 'PyQt4.QtCore.QObject'>,
 	Slot	<type 'function'>,
 	Group	<type 'str'>,
@@ -54,7 +54,7 @@ SignalsManager.add_clicked(
 ```
 * Specialized method for 'timeout' signal (used for QTimer):
 ```python
-SignalsManager.add_timeout(	
+signals_manager.add_timeout(	
 	QObject	<class 'PyQt4.QtCore.QObject'>,
 	Slot	<type 'function'>,
 	Group	<type 'str'>,
@@ -76,13 +76,13 @@ or on all signals (in SignalsManager):
 
 -> Example: 
 ```python
-self.signals_manager.disconnect_group("GUI")	# disconnect all signals in "GUI" group
+signals_manager.disconnect_group("GUI")	# disconnect all signals in "GUI" group
 ```
 
 # HowTo : Extends functionnalities [DEV-USER]
 ## Add new actions in SignalsManagers
 
-Fist in *signalsmanager.py*:
+First in *signalsmanager.py*:
 
 * Add import from signalsmanager_action:
 ```python
