@@ -1,18 +1,19 @@
 #introduction to the signal manager mechanism
-Our plugin uses a lot of signals in very distinct situation. For instance, while browsing the doc in the doc table of the plugin GUI, we use a whole set of signals that are of absolutely no use for tracking or autosave feature.
+Our plugin uses a lot of signals in very distinct situations. For instance, while browsing the doc in the doc table of the plugin GUI, we use a whole set of signals that are of absolutely no use for tracking or autosave feature.
 We designed an abstraction mecanism that permit to group signals into logical groups. That way, activating/desactivating signals is very easy, and one can't forget to activate/desactivate a signal.
 
-We implemented a signal manager trough 2 design pattern:
+We implemented a signal manager through 2 design pattern:
  - the singleton pattern : it guarantees that there is always one and only one signal manager, and that it can be accessed from everywhere
  - the abstract class pattern: It facilitate create new signals and adding it to a group of the signal manager
 
 # Functionnalities
+ * Qt/QGIS oriented. Designed around QObject's signals.
  * easily group signals, permit to activate/desactivate groups of signal safely
  * thread safe trough singleton
- * easy to acess from a nywhere trough singleton
+ * easy to acess from anywhere through singleton
  * design extensible
  * relatively efficient
- * easy to extend (customize) for other signals
+ * easy to extend (customize) for other signals/actions on signals
 
 # HowTo : Use SignalsManager [USER]
 
