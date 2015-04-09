@@ -8,5 +8,6 @@
  + Technical documentation
    - [[dev Main page|[dev]-Main-Page]]  
    - [[dev RoadMap|[dev]-RoadMap]]  
-   - [[dev doc|[dev]-Detailled-doc]]  
+   - [[dev doc|[dev]-Detailled-doc]]
+   - [[about signal manager|[dev]-Signal-Manager]]  
    - [[dev test|[dev]-Tests]]  
