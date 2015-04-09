@@ -29,17 +29,17 @@ Then to add a signal (QObject+Signature), we can use:
 ```python
 SignalsManager.add(
 	Object QT <class 'PyQt4.QtCore.QObject'>, 
-	Signature du Signal <type 'str'>, 
-	Slot pour gérer le signal <type 'function'>, 
-	Nom du groupe pour la gestion de ce signal <type 'str'>, 
-	Connection du signal ? <type 'bool'> = True)
+	Signal's Signature <type 'str'>, 
+	Slot to connect <type 'function'>, 
+	Group name  <type 'str'> = 'all', 
+	Connect signal by default ? <type 'bool'> = True)
 ```
 
 -> Example:
 ```python
 SignalsManager_manager.add(
 	qt_dlg,	# QObject from GUI QDialog
-	"currentIndexChanged (const QString &)",	# signature of Signal
+	"currentIndexChanged (const QString &)",	# Signal's signature
 	self.slot_currentIndexChanged,	# slot to connect
 	"GUI")	# group name
 ```
@@ -50,7 +50,7 @@ SignalsManager.add_clicked(
 	QObject	<class 'PyQt4.QtCore.QObject'>,
 	Slot	<type 'function'>,
 	Group	<type 'str'>,
-	Connection du signal ? <type 'bool'> = True)
+	Connect signal by default ? <type 'bool'> = True)
 ```
 * Specialized method for 'timeout' signal (used for QTimer):
 ```python
@@ -58,7 +58,7 @@ SignalsManager.add_timeout(
 	QObject	<class 'PyQt4.QtCore.QObject'>,
 	Slot	<type 'function'>,
 	Group	<type 'str'>,
-	Connection du signal ? <type 'bool'> = True)
+	Connect signal by default ? <type 'bool'> = True)
 ```
 
 By default, signals are automatically connected (action 'connect')
@@ -69,38 +69,74 @@ Right now (current implementation) we can:
 * start/stop (work on QTimer)
 
 For each action, we can perform the action on one single QObject+Signal, a group of signals,
-or on all signals (presents in SignalsManager):
-* ```python <action>( <class 'PyQt4.QtCore.QObject'>, [<type 'str'>, ...] )```
-* ```python <action>_all( [...] )```
-* ```python <action>_group( [...], group_name <type 'str')```
+or on all signals (in SignalsManager):
+* `<action>( <class 'PyQt4.QtCore.QObject'>, [<type 'str'>, ...] )`
+* `<action>_all( [...] )`
+* `<action>_group( [...], group_name <type 'str')`
 
 -> Example: 
+```python
+self.signals_manager.disconnect_group("GUI")	# disconnect all signals in "GUI" group
+```
 
-```python self.signals_manager.disconnect_group("GUI")	# disconnect all signals in "GUI" group ```
+# HowTo : Extends functionnalities [DEV-USER]
+## Add new actions in SignalsManagers
 
-#(advanced) relevant files for dev
- - to extend
-   * `signalsmanager.py` : file to define actions and classes 
- - to tweak our signal manager model 
-   * `singletons.py` : define a singleton class (inheritance mechanism is not used for the moment) 
-   * `signalsmanagerAbstract.py` : Abstract class for signal manager  : abstract class for creation of signal manager. Defines base mechanism for signal handling, group handling. This methods are never directly used. 
-   * `signalsmanagerImp.py` : This file implement the detail of each action for signals.
+Fist in *signalsmanager.py*:
 
-#(advanced) How to extend it
-On transmet le qbobject, la signature du signal, le groupe (éventuellement) dans lequel placer le signal,
-et on peut spécifier si on souhaite (ou non) connecter directement le signal à l'initialisation (i.e. rajout dans le signalmanager):
+* Add import from signalsmanager_action:
+```python
+from signalsmanager_actions import ISignalsManagerAction<Name_New_Action>
+```
 
-    def add(self, qobject, signal_signature, slot, s_group="all", b_connect_signal=True):
-    ...
+* Add in 'inheritance' list the new action interface:
+```python
+class ISignalsManager(	ISignalsManagerActionConnect,
+			...,
+			ISignalsManagerAction<Name_New_Action>):
+	...
+```
 
-On spécialise le 'add' d'au dessus pour les signaux 'clicked' de l'interface GUI Qt:
+Then in *signalsmanager_actions.py* :
 
-    def add_clicked(self, qobject, slot, s_group="all"):
-    ...
+  Add interface for the new action
+```python
+class ISignalsManagerAction<Name_New_Action>(SignalsManagerActionConnectImp):
 
-On spécialise le 'add' d'au dessus pour les signaux 'timeout' pour les QTimer (threads/process):
+    def <new_action>(self, qobject, signal_signature):
+	...
 
-    def add_timeout(self, qobject, slot, s_group="all"):
-    ...
+    def <new_action>_all(self):
+		self._action_for_all_({'action_for_all': self._<new_action>_with_key_test_})
 
-#(very advanced) details about our design 
+    def <new_action>_group(self, s_group="all"):
+	return self._action_for_group_with_test_({'action_for_all': self.<new_action>_all,
+	                                          'action_with_key_test': self._<new_action>_with_key_test_,
+	                                          's_group': s_group})
+```
+
+Then in *signalsmanagerImp.py* :
+
+  Add implementation of the new action
+
+- add a new entry in dictionnary herited from 'AbstractSignalsManagerWithSingletonPattern':
+```python
+class SignalsManagerAction<New_Action>Imp(AbstractSignalsManagerWithSingletonPattern):
+
+	AbstractSignalsManagerWithSingletonPattern.dict_actions[<string_id_new_action>] = {
+		'func_test_action': function test for new action <type 'function'>
+		'func_perform_action': function to perform for new action <type 'function'>
+	}
+ps: look into 'signalsmanagerImp.py' for inspiration ;-)
+```
+- add a method to use the new action:
+```python
+def _<new_action>_with_key_(self, key, interval):
+	action = self.dict_actions[<string_id_new_action>]
+	return self._action_with_test_({'key': key,
+	                                'func_test_action': action['func_test_action'],
+	                                'func_perform_action': action['func_perform_action'],
+					<eventually more 'parameters'>})
+```
+
+# Details about our design [DEV]
